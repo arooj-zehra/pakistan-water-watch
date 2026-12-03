@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-02T18:37:15+00:00",
-  "data_through": "2026-11-02",
+  "generated_at": "2026-12-03T10:26:46+00:00",
+  "data_through": "2026-11-24",
   "test_years": [
     2021,
     2023,
@@ -73,18 +73,18 @@
             "width90_rel": 0.3335386453371921
           },
           "2026": {
-            "n": 381,
-            "mae_model": 3128.3088055009584,
-            "mae_persistence": 4797.965879265092,
-            "mae_climatology": 11027.444881889764,
-            "mae_seasonal_naive": 19918.352285395762,
-            "nse_model": 0.9932158375704653,
-            "nse_persistence": 0.9865207898022478,
-            "skill_vs_persistence": 0.34799269435819247,
-            "coverage50": 0.5065616797900262,
-            "coverage80": 0.8136482939632546,
-            "coverage90": 0.931758530183727,
-            "width90_rel": 0.34305062985018847
+            "n": 399,
+            "mae_model": 3025.9389108454707,
+            "mae_persistence": 4624.122807017544,
+            "mae_climatology": 10653.83082706767,
+            "mae_seasonal_naive": 19026.308994708994,
+            "nse_model": 0.9933200923752921,
+            "nse_persistence": 0.9867383520548769,
+            "skill_vs_persistence": 0.3456188260715477,
+            "coverage50": 0.49874686716791977,
+            "coverage80": 0.8120300751879699,
+            "coverage90": 0.9298245614035088,
+            "width90_rel": 0.3424491147347149
           }
         },
         "primary": {
@@ -146,18 +146,18 @@
           }
         },
         "holdout": {
-          "n": 381,
-          "mae_model": 3128.3088055009584,
-          "mae_persistence": 4797.965879265092,
-          "mae_climatology": 11027.444881889764,
-          "mae_seasonal_naive": 19918.352285395762,
-          "nse_model": 0.9932158375704653,
-          "nse_persistence": 0.9865207898022478,
-          "skill_vs_persistence": 0.34799269435819247,
-          "coverage50": 0.5065616797900262,
-          "coverage80": 0.8136482939632546,
-          "coverage90": 0.931758530183727,
-          "width90_rel": 0.34305062985018847
+          "n": 399,
+          "mae_model": 3025.9389108454707,
+          "mae_persistence": 4624.122807017544,
+          "mae_climatology": 10653.83082706767,
+          "mae_seasonal_naive": 19026.308994708994,
+          "nse_model": 0.9933200923752921,
+          "nse_persistence": 0.9867383520548769,
+          "skill_vs_persistence": 0.3456188260715477,
+          "coverage50": 0.49874686716791977,
+          "coverage80": 0.8120300751879699,
+          "coverage90": 0.9298245614035088,
+          "width90_rel": 0.3424491147347149
         }
       },
       "3": {
@@ -219,18 +219,18 @@
             "width90_rel": 0.6026677133340883
           },
           "2026": {
-            "n": 363,
-            "mae_model": 7443.614251123419,
-            "mae_persistence": 10773.094582185491,
-            "mae_climatology": 11282.662534435261,
-            "mae_seasonal_naive": 20418.951364175562,
-            "nse_model": 0.965965935914045,
-            "nse_persistence": 0.9249917545163646,
-            "skill_vs_persistence": 0.3090551471225118,
-            "coverage50": 0.44077134986225897,
-            "coverage80": 0.8126721763085399,
-            "coverage90": 0.8870523415977961,
-            "width90_rel": 0.6575093283248103
+            "n": 379,
+            "mae_model": 7204.681494900452,
+            "mae_persistence": 10387.68689533861,
+            "mae_climatology": 10928.043535620052,
+            "mae_seasonal_naive": 19445.876543209877,
+            "nse_model": 0.9664862421089118,
+            "nse_persistence": 0.9261800109689953,
+            "skill_vs_persistence": 0.30642099944950263,
+            "coverage50": 0.43007915567282323,
+            "coverage80": 0.8100263852242744,
+            "coverage90": 0.8918205804749341,
+            "width90_rel": 0.6579195828626959
           }
         },
         "primary": {
@@ -292,18 +292,18 @@
           }
         },
         "holdout": {
-          "n": 363,
-          "mae_model": 7443.614251123419,
-          "mae_persistence": 10773.094582185491,
-          "mae_climatology": 11282.662534435261,
-          "mae_seasonal_naive": 20418.951364175562,
-          "nse_model": 0.965965935914045,
-          "nse_persistence": 0.9249917545163646,
-          "skill_vs_persistence": 0.3090551471225118,
-          "coverage50": 0.44077134986225897,
-          "coverage80": 0.8126721763085399,
-          "coverage90": 0.8870523415977961,
-          "width90_rel": 0.6575093283248103
+          "n": 379,
+          "mae_model": 7204.681494900452,
+          "mae_persistence": 10387.68689533861,
+          "mae_climatology": 10928.043535620052,
+          "mae_seasonal_naive": 19445.876543209877,
+          "nse_model": 0.9664862421089118,
+          "nse_persistence": 0.9261800109689953,
+          "skill_vs_persistence": 0.30642099944950263,
+          "coverage50": 0.43007915567282323,
+          "coverage80": 0.8100263852242744,
+          "coverage90": 0.8918205804749341,
+          "width90_rel": 0.6579195828626959
         }
       },
       "5": {
@@ -365,17 +365,17 @@
             "width90_rel": 0.7758847174376375
           },
           "2026": {
-            "n": 349,
-            "mae_model": 10916.187029632301,
-            "mae_persistence": 14040.162368672398,
-            "mae_climatology": 11263.385386819484,
-            "mae_seasonal_naive": 20616.059925093632,
-            "nse_model": 0.9176378484832942,
-            "nse_persistence": 0.8616232086657455,
-            "skill_vs_persistence": 0.22250279284594143,
-            "coverage50": 0.4813753581661891,
-            "coverage80": 0.7679083094555874,
-            "coverage90": 0.9054441260744985,
+            "n": 365,
+            "mae_model": 10528.071191144392,
+            "mae_persistence": 13497.397260273972,
+            "mae_climatology": 10896.009589041096,
+            "mae_seasonal_naive": 19583.703180212015,
+            "nse_model": 0.918971829560197,
+            "nse_persistence": 0.8639057325015249,
+            "skill_vs_persistence": 0.21999249276517985,
+            "coverage50": 0.473972602739726,
+            "coverage80": 0.7671232876712328,
+            "coverage90": 0.9068493150684932,
             "width90_rel": 0.8934139702056045
           }
         },
@@ -438,17 +438,17 @@
           }
         },
         "holdout": {
-          "n": 349,
-          "mae_model": 10916.187029632301,
-          "mae_persistence": 14040.162368672398,
-          "mae_climatology": 11263.385386819484,
-          "mae_seasonal_naive": 20616.059925093632,
-          "nse_model": 0.9176378484832942,
-          "nse_persistence": 0.8616232086657455,
-          "skill_vs_persistence": 0.22250279284594143,
-          "coverage50": 0.4813753581661891,
-          "coverage80": 0.7679083094555874,
-          "coverage90": 0.9054441260744985,
+          "n": 365,
+          "mae_model": 10528.071191144392,
+          "mae_persistence": 13497.397260273972,
+          "mae_climatology": 10896.009589041096,
+          "mae_seasonal_naive": 19583.703180212015,
+          "nse_model": 0.918971829560197,
+          "nse_persistence": 0.8639057325015249,
+          "skill_vs_persistence": 0.21999249276517985,
+          "coverage50": 0.473972602739726,
+          "coverage80": 0.7671232876712328,
+          "coverage90": 0.9068493150684932,
           "width90_rel": 0.8934139702056045
         }
       },
@@ -511,17 +511,17 @@
             "width90_rel": 0.9184838327283508
           },
           "2026": {
-            "n": 345,
-            "mae_model": 12669.820059799506,
-            "mae_persistence": 14742.512077294687,
-            "mae_climatology": 11406.523188405798,
-            "mae_seasonal_naive": 21112.384711779447,
-            "nse_model": 0.8882248119805817,
-            "nse_persistence": 0.8474688678302773,
-            "skill_vs_persistence": 0.1405928654918578,
-            "coverage50": 0.41739130434782606,
-            "coverage80": 0.7739130434782608,
-            "coverage90": 0.881159420289855,
+            "n": 361,
+            "mae_model": 12200.06945703725,
+            "mae_persistence": 14175.253924284396,
+            "mae_climatology": 11028.73268698061,
+            "mae_seasonal_naive": 20048.206855791963,
+            "nse_model": 0.8901244397319018,
+            "nse_persistence": 0.8500919198677629,
+            "skill_vs_persistence": 0.13934032348184955,
+            "coverage50": 0.42105263157894735,
+            "coverage80": 0.7728531855955678,
+            "coverage90": 0.8781163434903048,
             "width90_rel": 0.9758578017391332
           }
         },
@@ -584,17 +584,17 @@
           }
         },
         "holdout": {
-          "n": 345,
-          "mae_model": 12669.820059799506,
-          "mae_persistence": 14742.512077294687,
-          "mae_climatology": 11406.523188405798,
-          "mae_seasonal_naive": 21112.384711779447,
-          "nse_model": 0.8882248119805817,
-          "nse_persistence": 0.8474688678302773,
-          "skill_vs_persistence": 0.1405928654918578,
-          "coverage50": 0.41739130434782606,
-          "coverage80": 0.7739130434782608,
-          "coverage90": 0.881159420289855,
+          "n": 361,
+          "mae_model": 12200.06945703725,
+          "mae_persistence": 14175.253924284396,
+          "mae_climatology": 11028.73268698061,
+          "mae_seasonal_naive": 20048.206855791963,
+          "nse_model": 0.8901244397319018,
+          "nse_persistence": 0.8500919198677629,
+          "skill_vs_persistence": 0.13934032348184955,
+          "coverage50": 0.42105263157894735,
+          "coverage80": 0.7728531855955678,
+          "coverage90": 0.8781163434903048,
           "width90_rel": 0.9758578017391332
         }
       },
@@ -657,18 +657,18 @@
             "width90_rel": 1.054695537455012
           },
           "2026": {
-            "n": 339,
-            "mae_model": 12005.458845677582,
-            "mae_persistence": 16844.64110127827,
-            "mae_climatology": 11554.558997050148,
-            "mae_seasonal_naive": 21523.89513108614,
-            "nse_model": 0.9104185347971411,
-            "nse_persistence": 0.8422571818536041,
-            "skill_vs_persistence": 0.2872831915209795,
-            "coverage50": 0.5250737463126843,
-            "coverage80": 0.799410029498525,
-            "coverage90": 0.911504424778761,
-            "width90_rel": 1.066814210494443
+            "n": 357,
+            "mae_model": 11504.436926636467,
+            "mae_persistence": 16133.006535947714,
+            "mae_climatology": 11108.032212885155,
+            "mae_seasonal_naive": 20440.21201413427,
+            "nse_model": 0.9121875431516118,
+            "nse_persistence": 0.8453653272218083,
+            "skill_vs_persistence": 0.2869006219639114,
+            "coverage50": 0.5294117647058824,
+            "coverage80": 0.7927170868347339,
+            "coverage90": 0.9103641456582633,
+            "width90_rel": 1.064752851969472
           }
         },
         "primary": {
@@ -730,18 +730,18 @@
           }
         },
         "holdout": {
-          "n": 339,
-          "mae_model": 12005.458845677582,
-          "mae_persistence": 16844.64110127827,
-          "mae_climatology": 11554.558997050148,
-          "mae_seasonal_naive": 21523.89513108614,
-          "nse_model": 0.9104185347971411,
-          "nse_persistence": 0.8422571818536041,
-          "skill_vs_persistence": 0.2872831915209795,
-          "coverage50": 0.5250737463126843,
-          "coverage80": 0.799410029498525,
-          "coverage90": 0.911504424778761,
-          "width90_rel": 1.066814210494443
+          "n": 357,
+          "mae_model": 11504.436926636467,
+          "mae_persistence": 16133.006535947714,
+          "mae_climatology": 11108.032212885155,
+          "mae_seasonal_naive": 20440.21201413427,
+          "nse_model": 0.9121875431516118,
+          "nse_persistence": 0.8453653272218083,
+          "skill_vs_persistence": 0.2869006219639114,
+          "coverage50": 0.5294117647058824,
+          "coverage80": 0.7927170868347339,
+          "coverage90": 0.9103641456582633,
+          "width90_rel": 1.064752851969472
         }
       }
     },
@@ -805,18 +805,18 @@
             "width90_rel": 0.3182414913652509
           },
           "2026": {
-            "n": 381,
-            "mae_model": 3224.0879456935563,
-            "mae_persistence": 4797.965879265092,
-            "mae_climatology": 11027.444881889764,
-            "mae_seasonal_naive": 19918.352285395762,
-            "nse_model": 0.9927862244113489,
-            "nse_persistence": 0.9865207898022478,
-            "skill_vs_persistence": 0.32803024722897933,
-            "coverage50": 0.5118110236220472,
-            "coverage80": 0.8241469816272966,
-            "coverage90": 0.9133858267716536,
-            "width90_rel": 0.3332912454179811
+            "n": 399,
+            "mae_model": 3120.344361177796,
+            "mae_persistence": 4624.122807017544,
+            "mae_climatology": 10653.83082706767,
+            "mae_seasonal_naive": 19026.308994708994,
+            "nse_model": 0.9928969691021235,
+            "nse_persistence": 0.9867383520548769,
+            "skill_vs_persistence": 0.32520296466988763,
+            "coverage50": 0.5112781954887218,
+            "coverage80": 0.8245614035087719,
+            "coverage90": 0.9122807017543859,
+            "width90_rel": 0.33280604922666074
           }
         },
         "primary": {
@@ -878,18 +878,18 @@
           }
         },
         "holdout": {
-          "n": 381,
-          "mae_model": 3224.0879456935563,
-          "mae_persistence": 4797.965879265092,
-          "mae_climatology": 11027.444881889764,
-          "mae_seasonal_naive": 19918.352285395762,
-          "nse_model": 0.9927862244113489,
-          "nse_persistence": 0.9865207898022478,
-          "skill_vs_persistence": 0.32803024722897933,
-          "coverage50": 0.5118110236220472,
-          "coverage80": 0.8241469816272966,
-          "coverage90": 0.9133858267716536,
-          "width90_rel": 0.3332912454179811
+          "n": 399,
+          "mae_model": 3120.344361177796,
+          "mae_persistence": 4624.122807017544,
+          "mae_climatology": 10653.83082706767,
+          "mae_seasonal_naive": 19026.308994708994,
+          "nse_model": 0.9928969691021235,
+          "nse_persistence": 0.9867383520548769,
+          "skill_vs_persistence": 0.32520296466988763,
+          "coverage50": 0.5112781954887218,
+          "coverage80": 0.8245614035087719,
+          "coverage90": 0.9122807017543859,
+          "width90_rel": 0.33280604922666074
         }
       },
       "3": {
@@ -951,18 +951,18 @@
             "width90_rel": 0.5415691234479934
           },
           "2026": {
-            "n": 363,
-            "mae_model": 6682.820989580295,
-            "mae_persistence": 10773.094582185491,
-            "mae_climatology": 11282.662534435261,
-            "mae_seasonal_naive": 20418.951364175562,
-            "nse_model": 0.9723797973325546,
-            "nse_persistence": 0.9249917545163646,
-            "skill_vs_persistence": 0.3796748985541182,
-            "coverage50": 0.45454545454545453,
-            "coverage80": 0.7961432506887053,
-            "coverage90": 0.8870523415977961,
-            "width90_rel": 0.5804316379823606
+            "n": 379,
+            "mae_model": 6472.7139269117,
+            "mae_persistence": 10387.68689533861,
+            "mae_climatology": 10928.043535620052,
+            "mae_seasonal_naive": 19445.876543209877,
+            "nse_model": 0.9727971454619301,
+            "nse_persistence": 0.9261800109689953,
+            "skill_vs_persistence": 0.37688592348540295,
+            "coverage50": 0.44327176781002636,
+            "coverage80": 0.7862796833773087,
+            "coverage90": 0.8891820580474934,
+            "width90_rel": 0.57625694684371
           }
         },
         "primary": {
@@ -1024,18 +1024,18 @@
           }
         },
         "holdout": {
-          "n": 363,
-          "mae_model": 6682.820989580295,
-          "mae_persistence": 10773.094582185491,
-          "mae_climatology": 11282.662534435261,
-          "mae_seasonal_naive": 20418.951364175562,
-          "nse_model": 0.9723797973325546,
-          "nse_persistence": 0.9249917545163646,
-          "skill_vs_persistence": 0.3796748985541182,
-          "coverage50": 0.45454545454545453,
-          "coverage80": 0.7961432506887053,
-          "coverage90": 0.8870523415977961,
-          "width90_rel": 0.5804316379823606
+          "n": 379,
+          "mae_model": 6472.7139269117,
+          "mae_persistence": 10387.68689533861,
+          "mae_climatology": 10928.043535620052,
+          "mae_seasonal_naive": 19445.876543209877,
+          "nse_model": 0.9727971454619301,
+          "nse_persistence": 0.9261800109689953,
+          "skill_vs_persistence": 0.37688592348540295,
+          "coverage50": 0.44327176781002636,
+          "coverage80": 0.7862796833773087,
+          "coverage90": 0.8891820580474934,
+          "width90_rel": 0.57625694684371
         }
       },
       "5": {
@@ -1097,18 +1097,18 @@
             "width90_rel": 0.6975709827547665
           },
           "2026": {
-            "n": 349,
-            "mae_model": 8105.543379555991,
-            "mae_persistence": 14040.162368672398,
-            "mae_climatology": 11263.385386819484,
-            "mae_seasonal_naive": 20616.059925093632,
-            "nse_model": 0.9556842598073223,
-            "nse_persistence": 0.8616232086657455,
-            "skill_vs_persistence": 0.42268877191607357,
-            "coverage50": 0.4670487106017192,
-            "coverage80": 0.7765042979942693,
-            "coverage90": 0.8911174785100286,
-            "width90_rel": 0.7618061269411385
+            "n": 365,
+            "mae_model": 7818.621669237351,
+            "mae_persistence": 13497.397260273972,
+            "mae_climatology": 10896.009589041096,
+            "mae_seasonal_naive": 19583.703180212015,
+            "nse_model": 0.9563993972653796,
+            "nse_persistence": 0.8639057325015249,
+            "skill_vs_persistence": 0.42073115886946577,
+            "coverage50": 0.4547945205479452,
+            "coverage80": 0.7753424657534247,
+            "coverage90": 0.8931506849315068,
+            "width90_rel": 0.761320721363945
           }
         },
         "primary": {
@@ -1170,18 +1170,18 @@
           }
         },
         "holdout": {
-          "n": 349,
-          "mae_model": 8105.543379555991,
-          "mae_persistence": 14040.162368672398,
-          "mae_climatology": 11263.385386819484,
-          "mae_seasonal_naive": 20616.059925093632,
-          "nse_model": 0.9556842598073223,
-          "nse_persistence": 0.8616232086657455,
-          "skill_vs_persistence": 0.42268877191607357,
-          "coverage50": 0.4670487106017192,
-          "coverage80": 0.7765042979942693,
-          "coverage90": 0.8911174785100286,
-          "width90_rel": 0.7618061269411385
+          "n": 365,
+          "mae_model": 7818.621669237351,
+          "mae_persistence": 13497.397260273972,
+          "mae_climatology": 10896.009589041096,
+          "mae_seasonal_naive": 19583.703180212015,
+          "nse_model": 0.9563993972653796,
+          "nse_persistence": 0.8639057325015249,
+          "skill_vs_persistence": 0.42073115886946577,
+          "coverage50": 0.4547945205479452,
+          "coverage80": 0.7753424657534247,
+          "coverage90": 0.8931506849315068,
+          "width90_rel": 0.761320721363945
         }
       },
       "7": {
@@ -1243,18 +1243,18 @@
             "width90_rel": 0.8208754258816258
           },
           "2026": {
-            "n": 345,
-            "mae_model": 9615.83014053061,
-            "mae_persistence": 14742.512077294687,
-            "mae_climatology": 11406.523188405798,
-            "mae_seasonal_naive": 21112.384711779447,
-            "nse_model": 0.9418256193710743,
-            "nse_persistence": 0.8474688678302773,
-            "skill_vs_persistence": 0.3477481931088128,
-            "coverage50": 0.42028985507246375,
-            "coverage80": 0.7681159420289855,
-            "coverage90": 0.8985507246376812,
-            "width90_rel": 0.8907655131829574
+            "n": 361,
+            "mae_model": 9268.746939863684,
+            "mae_persistence": 14175.253924284396,
+            "mae_climatology": 11028.73268698061,
+            "mae_seasonal_naive": 20048.206855791963,
+            "nse_model": 0.9427982923474926,
+            "nse_persistence": 0.8500919198677629,
+            "skill_vs_persistence": 0.34613185842231076,
+            "coverage50": 0.42105263157894735,
+            "coverage80": 0.7645429362880887,
+            "coverage90": 0.8947368421052632,
+            "width90_rel": 0.8816578615146407
           }
         },
         "primary": {
@@ -1316,18 +1316,18 @@
           }
         },
         "holdout": {
-          "n": 345,
-          "mae_model": 9615.83014053061,
-          "mae_persistence": 14742.512077294687,
-          "mae_climatology": 11406.523188405798,
-          "mae_seasonal_naive": 21112.384711779447,
-          "nse_model": 0.9418256193710743,
-          "nse_persistence": 0.8474688678302773,
-          "skill_vs_persistence": 0.3477481931088128,
-          "coverage50": 0.42028985507246375,
-          "coverage80": 0.7681159420289855,
-          "coverage90": 0.8985507246376812,
-          "width90_rel": 0.8907655131829574
+          "n": 361,
+          "mae_model": 9268.746939863684,
+          "mae_persistence": 14175.253924284396,
+          "mae_climatology": 11028.73268698061,
+          "mae_seasonal_naive": 20048.206855791963,
+          "nse_model": 0.9427982923474926,
+          "nse_persistence": 0.8500919198677629,
+          "skill_vs_persistence": 0.34613185842231076,
+          "coverage50": 0.42105263157894735,
+          "coverage80": 0.7645429362880887,
+          "coverage90": 0.8947368421052632,
+          "width90_rel": 0.8816578615146407
         }
       },
       "10": {
@@ -1389,18 +1389,18 @@
             "width90_rel": 1.0438798403088914
           },
           "2026": {
-            "n": 339,
-            "mae_model": 10187.117514036509,
-            "mae_persistence": 16844.64110127827,
-            "mae_climatology": 11554.558997050148,
-            "mae_seasonal_naive": 21523.89513108614,
-            "nse_model": 0.9401571333019639,
-            "nse_persistence": 0.8422571818536041,
-            "skill_vs_persistence": 0.39523095489024995,
-            "coverage50": 0.4778761061946903,
-            "coverage80": 0.7728613569321534,
-            "coverage90": 0.9026548672566371,
-            "width90_rel": 0.9554854508010756
+            "n": 357,
+            "mae_model": 9773.269388420822,
+            "mae_persistence": 16133.006535947714,
+            "mae_climatology": 11108.032212885155,
+            "mae_seasonal_naive": 20440.21201413427,
+            "nse_model": 0.9413235361495541,
+            "nse_persistence": 0.8453653272218083,
+            "skill_vs_persistence": 0.3942065685869566,
+            "coverage50": 0.48179271708683474,
+            "coverage80": 0.7647058823529411,
+            "coverage90": 0.8991596638655462,
+            "width90_rel": 0.9434985432783431
           }
         },
         "primary": {
@@ -1462,18 +1462,18 @@
           }
         },
         "holdout": {
-          "n": 339,
-          "mae_model": 10187.117514036509,
-          "mae_persistence": 16844.64110127827,
-          "mae_climatology": 11554.558997050148,
-          "mae_seasonal_naive": 21523.89513108614,
-          "nse_model": 0.9401571333019639,
-          "nse_persistence": 0.8422571818536041,
-          "skill_vs_persistence": 0.39523095489024995,
-          "coverage50": 0.4778761061946903,
-          "coverage80": 0.7728613569321534,
-          "coverage90": 0.9026548672566371,
-          "width90_rel": 0.9554854508010756
+          "n": 357,
+          "mae_model": 9773.269388420822,
+          "mae_persistence": 16133.006535947714,
+          "mae_climatology": 11108.032212885155,
+          "mae_seasonal_naive": 20440.21201413427,
+          "nse_model": 0.9413235361495541,
+          "nse_persistence": 0.8453653272218083,
+          "skill_vs_persistence": 0.3942065685869566,
+          "coverage50": 0.48179271708683474,
+          "coverage80": 0.7647058823529411,
+          "coverage90": 0.8991596638655462,
+          "width90_rel": 0.9434985432783431
         }
       }
     }

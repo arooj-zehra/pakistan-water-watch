@@ -20,5 +20,16 @@
   ],
   "candidate_mean_skill": 0.19883331408055274,
   "current_mean_skill": 0.19883331408055277
+ },
+ {
+  "at": "2026-12-03T10:27:06+00:00",
+  "candidate": "v20261124",
+  "current": "v20261102",
+  "promoted": true,
+  "reasons": [
+   "average backtest skill 19.9% vs current 19.9%"
+  ],
+  "candidate_mean_skill": 0.19883331408055274,
+  "current_mean_skill": 0.19883331408055274
  }
 ]

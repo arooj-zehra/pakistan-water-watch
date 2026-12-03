@@ -6172,3 +6172,5 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-11-23,gilgit,2.2,-9.7,-2.6,0.0,0.0,era5
 2026-11-24,gilgit,3.4,-7.3,-1.7,0.0,0.0,era5
 2026-11-25,gilgit,4.0,-8.3,-1.6,0.0,0.0,era5
+2026-11-26,gilgit,3.7,-8.2,-1.8,0.0,0.0,era5
+2026-11-27,gilgit,4.2,-7.7,-1.4,0.0,0.0,era5
