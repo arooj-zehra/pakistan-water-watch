@@ -6172,3 +6172,5 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-11-23,muzaffarabad,25.2,5.2,15.0,0.0,0.0,era5
 2026-11-24,muzaffarabad,25.8,7.2,15.9,0.0,0.0,era5
 2026-11-25,muzaffarabad,25.6,5.5,15.2,0.0,0.0,era5
+2026-11-26,muzaffarabad,25.0,5.9,15.1,0.0,0.0,era5
+2026-11-27,muzaffarabad,23.8,6.8,14.8,0.0,0.0,era5

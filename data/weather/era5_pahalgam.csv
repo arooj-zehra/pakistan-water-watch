@@ -6172,3 +6172,5 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-11-23,pahalgam,8.8,-9.0,-1.4,0.0,0.0,era5
 2026-11-24,pahalgam,11.4,-5.1,0.5,0.0,0.0,era5
 2026-11-25,pahalgam,12.2,-6.3,0.2,0.0,0.0,era5
+2026-11-26,pahalgam,11.7,-6.0,0.5,0.0,0.0,era5
+2026-11-27,pahalgam,13.3,-6.4,0.4,0.0,0.0,era5
