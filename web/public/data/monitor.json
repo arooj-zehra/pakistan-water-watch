@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-12-06T14:16:58+00:00",
+ "generated_at": "2026-12-07T16:44:41+00:00",
  "status": "watch",
  "alerts": [],
  "watch": [
-  "tarbela: log_q0 PSI 1.66 (top quarter of 8 past years)",
-  "mangla: log_q0 PSI 2.10 (top quarter of 8 past years)"
+  "tarbela: log_q0 PSI 1.61 (top quarter of 8 past years)"
  ],
  "window_days": 60,
  "recent_scores": {
@@ -57,42 +56,42 @@
  "drift": {
   "tarbela": {
    "log_q0": {
-    "psi": 1.656,
+    "psi": 1.609,
     "past_years": 8,
-    "past_max": 2.082,
-    "past_p75": 0.307
+    "past_max": 2.043,
+    "past_p75": 0.459
    },
    "pdd7": {
-    "psi": 0.433,
+    "psi": 0.343,
     "past_years": 10,
-    "past_max": 0.636,
-    "past_p75": 0.526
+    "past_max": 1.772,
+    "past_p75": 0.639
    },
    "precip7": {
-    "psi": 0.077,
+    "psi": 0.181,
     "past_years": 10,
-    "past_max": 1.917,
-    "past_p75": 0.456
+    "past_max": 1.699,
+    "past_p75": 0.384
    }
   },
   "mangla": {
    "log_q0": {
-    "psi": 2.095,
+    "psi": 1.888,
     "past_years": 8,
-    "past_max": 4.928,
-    "past_p75": 1.953
+    "past_max": 6.122,
+    "past_p75": 2.965
    },
    "pdd7": {
-    "psi": 0.33,
+    "psi": 0.329,
     "past_years": 10,
-    "past_max": 1.585,
-    "past_p75": 0.529
+    "past_max": 2.473,
+    "past_p75": 1.453
    },
    "precip7": {
-    "psi": 0.141,
+    "psi": 0.079,
     "past_years": 10,
-    "past_max": 2.298,
-    "past_p75": 1.761
+    "past_max": 2.268,
+    "past_p75": 1.506
    }
   }
  },
