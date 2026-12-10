@@ -6180,3 +6180,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-01,naran,8.8,-1.7,2.7,0.0,0.0,era5
 2026-12-02,naran,9.0,0.6,4.2,0.0,0.0,era5
 2026-12-03,naran,6.7,-0.2,3.5,3.3,0.0,era5
+2026-12-04,naran,2.3,-2.1,0.9,19.7,0.0,era5

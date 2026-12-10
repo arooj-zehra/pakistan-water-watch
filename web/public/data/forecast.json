@@ -1,6 +1,6 @@
 {
  "model_version": "v20261124",
- "issued_at": "2026-12-09T18:47:50+00:00",
+ "issued_at": "2026-12-10T20:40:34+00:00",
  "horizons": [
   1,
   3,
@@ -16,84 +16,84 @@
  "units": "cusecs",
  "weather_adjustments": {
   "gilgit": {
-   "tmax_c": -9.11,
-   "tmin_c": -9.16,
-   "tmean_c": -8.54,
-   "precip_mm": 1.43,
+   "tmax_c": -8.83,
+   "tmin_c": -8.93,
+   "tmean_c": -8.31,
+   "precip_mm": 1.33,
+   "snowfall_cm": 1.0,
+   "overlap_days": 56
+  },
+  "skardu": {
+   "tmax_c": -6.06,
+   "tmin_c": -8.4,
+   "tmean_c": -7.02,
+   "precip_mm": 0.9,
+   "snowfall_cm": 2.0,
+   "overlap_days": 54
+  },
+  "astore": {
+   "tmax_c": -2.68,
+   "tmin_c": 0.16,
+   "tmean_c": -1.26,
+   "precip_mm": 0.66,
+   "snowfall_cm": 0.5,
+   "overlap_days": 54
+  },
+  "hunza": {
+   "tmax_c": -4.92,
+   "tmin_c": -6.8,
+   "tmean_c": -5.34,
+   "precip_mm": 0.87,
+   "snowfall_cm": 1.05,
+   "overlap_days": 54
+  },
+  "leh": {
+   "tmax_c": -1.58,
+   "tmin_c": -7.96,
+   "tmean_c": -4.83,
+   "precip_mm": 2.0,
+   "snowfall_cm": 1.2,
+   "overlap_days": 54
+  },
+  "srinagar": {
+   "tmax_c": 2.09,
+   "tmin_c": 1.78,
+   "tmean_c": 1.35,
+   "precip_mm": 1.44,
    "snowfall_cm": 1.0,
    "overlap_days": 54
   },
-  "skardu": {
-   "tmax_c": -5.93,
-   "tmin_c": -8.34,
-   "tmean_c": -6.93,
-   "precip_mm": 0.98,
-   "snowfall_cm": 2.0,
-   "overlap_days": 55
-  },
-  "astore": {
-   "tmax_c": -2.59,
-   "tmin_c": 0.13,
-   "tmean_c": -1.22,
-   "precip_mm": 0.66,
-   "snowfall_cm": 0.5,
-   "overlap_days": 55
-  },
-  "hunza": {
-   "tmax_c": -4.89,
-   "tmin_c": -6.92,
-   "tmean_c": -5.4,
-   "precip_mm": 0.82,
-   "snowfall_cm": 1.01,
-   "overlap_days": 55
-  },
-  "leh": {
-   "tmax_c": -1.48,
-   "tmin_c": -7.77,
-   "tmean_c": -4.67,
-   "precip_mm": 2.0,
-   "snowfall_cm": 0.9,
-   "overlap_days": 55
-  },
-  "srinagar": {
-   "tmax_c": 1.94,
-   "tmin_c": 1.71,
-   "tmean_c": 1.25,
-   "precip_mm": 1.49,
-   "snowfall_cm": 1.0,
-   "overlap_days": 55
-  },
   "pahalgam": {
-   "tmax_c": -0.03,
-   "tmin_c": -0.57,
-   "tmean_c": -1.08,
-   "precip_mm": 0.69,
+   "tmax_c": 0.04,
+   "tmin_c": -0.67,
+   "tmean_c": -1.1,
+   "precip_mm": 0.78,
    "snowfall_cm": 0.5,
-   "overlap_days": 55
+   "overlap_days": 54
   },
   "muzaffarabad": {
-   "tmax_c": 0.23,
-   "tmin_c": 0.55,
-   "tmean_c": 1.09,
-   "precip_mm": 0.68,
+   "tmax_c": 0.19,
+   "tmin_c": 0.58,
+   "tmean_c": 1.07,
+   "precip_mm": 0.74,
    "snowfall_cm": 1.0,
-   "overlap_days": 55
+   "overlap_days": 54
   },
   "naran": {
    "tmax_c": 0.33,
-   "tmin_c": 2.09,
-   "tmean_c": 1.08,
-   "precip_mm": 0.99,
-   "snowfall_cm": 1.0,
-   "overlap_days": 55
+   "tmin_c": 2.14,
+   "tmean_c": 1.07,
+   "precip_mm": 0.92,
+   "snowfall_cm": 0.5,
+   "overlap_days": 54
   },
   "kel": {
    "tmax_c": -1.81,
-   "tmin_c": 1.47,
-   "tmean_c": -0.47,
-   "precip_mm": 0.71,
+   "tmin_c": 1.5,
+   "tmean_c": -0.45,
+   "precip_mm": 0.7,
    "snowfall_cm": 1.0,
-   "overlap_days": 55
+   "overlap_days": 54
   }
  },
  "stations": {
@@ -101,30 +101,30 @@
    "issue_date": "2026-12-08",
    "inflow_today": 22500,
    "observed_today": true,
-   "data_age_days": 1,
+   "data_age_days": 2,
    "weather_through": "2026-12-08",
    "warnings": [],
    "forecasts": [
     {
      "h": 1,
      "target_date": "2026-12-09",
-     "p05": 18995,
-     "p10": 19616,
-     "p25": 20902,
-     "p50": 21499,
-     "p75": 23838,
-     "p90": 26672,
-     "p95": 29066,
+     "p05": 19041,
+     "p10": 19542,
+     "p25": 20945,
+     "p50": 21423,
+     "p75": 23978,
+     "p90": 25547,
+     "p95": 28987,
      "drivers": [
       {
        "feature": "snow7",
        "label": "snowfall over a week",
-       "effect_pct": -0.9
+       "effect_pct": -1.4
       },
       {
        "feature": "precip3",
        "label": "rain and snow over 3 days",
-       "effect_pct": -0.9
+       "effect_pct": -1.0
       },
       {
        "feature": "d1",
@@ -137,13 +137,13 @@
     {
      "h": 3,
      "target_date": "2026-12-11",
-     "p05": 15388,
-     "p10": 16033,
-     "p25": 18504,
-     "p50": 21140,
-     "p75": 21323,
-     "p90": 24312,
-     "p95": 26290,
+     "p05": 15333,
+     "p10": 16220,
+     "p25": 18697,
+     "p50": 20985,
+     "p75": 21566,
+     "p90": 24182,
+     "p95": 26369,
      "drivers": [
       {
        "feature": "precip3",
@@ -153,7 +153,7 @@
       {
        "feature": "dl1",
        "label": "lake level change since yesterday",
-       "effect_pct": 2.5
+       "effect_pct": 2.4
       },
       {
        "feature": "snow7",
@@ -166,28 +166,28 @@
     {
      "h": 5,
      "target_date": "2026-12-13",
-     "p05": 13885,
-     "p10": 14800,
-     "p25": 16517,
-     "p50": 18575,
-     "p75": 22222,
-     "p90": 27423,
-     "p95": 31073,
+     "p05": 13915,
+     "p10": 14935,
+     "p25": 16612,
+     "p50": 18562,
+     "p75": 22445,
+     "p90": 27245,
+     "p95": 30871,
      "drivers": [
       {
        "feature": "precip3",
        "label": "rain and snow over 3 days",
-       "effect_pct": -5.7
+       "effect_pct": -6.0
       },
       {
        "feature": "snow7",
        "label": "snowfall over a week",
-       "effect_pct": -2.7
+       "effect_pct": -2.9
       },
       {
        "feature": "dl1",
        "label": "lake level change since yesterday",
-       "effect_pct": 2.3
+       "effect_pct": 2.5
       }
      ],
      "explanation": "Biggest influences: rain and snow over 3 days (\u22126%), snowfall over a week (\u22123%), lake level change since yesterday (+2%)"
@@ -195,60 +195,60 @@
     {
      "h": 7,
      "target_date": "2026-12-15",
-     "p05": 14462,
-     "p10": 14581,
-     "p25": 17022,
-     "p50": 19945,
-     "p75": 24885,
-     "p90": 30191,
-     "p95": 33948,
+     "p05": 14497,
+     "p10": 14972,
+     "p25": 17122,
+     "p50": 20158,
+     "p75": 25581,
+     "p90": 31338,
+     "p95": 35771,
      "drivers": [
       {
        "feature": "precip3",
        "label": "rain and snow over 3 days",
-       "effect_pct": -6.3
+       "effect_pct": -6.2
       },
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": -2.5
+       "effect_pct": -2.7
       },
       {
        "feature": "dl1",
        "label": "lake level change since yesterday",
-       "effect_pct": 1.7
+       "effect_pct": 1.6
       }
      ],
-     "explanation": "Biggest influences: rain and snow over 3 days (\u22126%), today's inflow (\u22122%), lake level change since yesterday (+2%)"
+     "explanation": "Biggest influences: rain and snow over 3 days (\u22126%), today's inflow (\u22123%), lake level change since yesterday (+2%)"
     },
     {
      "h": 10,
      "target_date": "2026-12-18",
-     "p05": 14897,
-     "p10": 15663,
-     "p25": 18088,
-     "p50": 21390,
-     "p75": 26919,
-     "p90": 30311,
-     "p95": 32618,
+     "p05": 14907,
+     "p10": 15563,
+     "p25": 18084,
+     "p50": 21627,
+     "p75": 27248,
+     "p90": 30468,
+     "p95": 32613,
      "drivers": [
       {
        "feature": "doy",
        "label": "the time of year",
-       "effect_pct": -3.8
-      },
-      {
-       "feature": "precip3",
-       "label": "rain and snow over 3 days",
-       "effect_pct": -3.1
+       "effect_pct": -4.2
       },
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": -3.1
+       "effect_pct": -3.6
+      },
+      {
+       "feature": "precip3",
+       "label": "rain and snow over 3 days",
+       "effect_pct": -3.5
       }
      ],
-     "explanation": "Biggest influences: the time of year (\u22124%), rain and snow over 3 days (\u22123%), today's inflow (\u22123%)"
+     "explanation": "Biggest influences: the time of year (\u22124%), today's inflow (\u22124%), rain and snow over 3 days (\u22124%)"
     }
    ]
   },
@@ -256,20 +256,20 @@
    "issue_date": "2026-12-08",
    "inflow_today": 4700,
    "observed_today": true,
-   "data_age_days": 1,
+   "data_age_days": 2,
    "weather_through": "2026-12-08",
    "warnings": [],
    "forecasts": [
     {
      "h": 1,
      "target_date": "2026-12-09",
-     "p05": 3545,
-     "p10": 3872,
-     "p25": 4313,
-     "p50": 4950,
-     "p75": 5734,
-     "p90": 7187,
-     "p95": 7832,
+     "p05": 3596,
+     "p10": 3898,
+     "p25": 4315,
+     "p50": 4912,
+     "p75": 5700,
+     "p90": 7185,
+     "p95": 7831,
      "drivers": [
       {
        "feature": "d1",
@@ -279,7 +279,7 @@
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 2.0
+       "effect_pct": 1.9
       },
       {
        "feature": "observed0",
@@ -293,17 +293,17 @@
      "h": 3,
      "target_date": "2026-12-11",
      "p05": 2964,
-     "p10": 3381,
-     "p25": 4100,
-     "p50": 4922,
-     "p75": 5688,
-     "p90": 6414,
-     "p95": 7418,
+     "p10": 3323,
+     "p25": 4093,
+     "p50": 4924,
+     "p75": 5670,
+     "p90": 6305,
+     "p95": 7376,
      "drivers": [
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 7.8
+       "effect_pct": 8.1
       },
       {
        "feature": "precip3",
@@ -313,7 +313,7 @@
       {
        "feature": "d1",
        "label": "change since yesterday",
-       "effect_pct": 1.6
+       "effect_pct": 1.5
       }
      ],
      "explanation": "Biggest influences: today's inflow (+8%), rain and snow over 3 days (\u22122%), change since yesterday (+2%)"
@@ -321,13 +321,13 @@
     {
      "h": 5,
      "target_date": "2026-12-13",
-     "p05": 2332,
-     "p10": 2943,
-     "p25": 3596,
-     "p50": 4773,
-     "p75": 5251,
-     "p90": 6162,
-     "p95": 8434,
+     "p05": 2351,
+     "p10": 2957,
+     "p25": 3616,
+     "p50": 4769,
+     "p75": 5336,
+     "p90": 6297,
+     "p95": 8457,
      "drivers": [
       {
        "feature": "log_q0",
@@ -342,7 +342,7 @@
       {
        "feature": "d14",
        "label": "change over two weeks",
-       "effect_pct": 3.2
+       "effect_pct": 3.3
       }
      ],
      "explanation": "Biggest influences: today's inflow (+11%), rain and snow over 3 days (\u22125%), change over two weeks (+3%)"
@@ -350,18 +350,18 @@
     {
      "h": 7,
      "target_date": "2026-12-15",
-     "p05": 2956,
-     "p10": 3083,
-     "p25": 3844,
-     "p50": 5350,
-     "p75": 6779,
-     "p90": 9061,
-     "p95": 10257,
+     "p05": 2896,
+     "p10": 3101,
+     "p25": 3848,
+     "p50": 5420,
+     "p75": 6716,
+     "p90": 8614,
+     "p95": 10187,
      "drivers": [
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 14.6
+       "effect_pct": 14.9
       },
       {
        "feature": "d14",
@@ -371,7 +371,7 @@
       {
        "feature": "precip3",
        "label": "rain and snow over 3 days",
-       "effect_pct": -4.0
+       "effect_pct": -4.1
       }
      ],
      "explanation": "Biggest influences: today's inflow (+15%), change over two weeks (+4%), rain and snow over 3 days (\u22124%)"
@@ -379,31 +379,31 @@
     {
      "h": 10,
      "target_date": "2026-12-18",
-     "p05": 2922,
-     "p10": 3434,
-     "p25": 4283,
-     "p50": 5343,
-     "p75": 6402,
-     "p90": 8070,
-     "p95": 9230,
+     "p05": 2927,
+     "p10": 3448,
+     "p25": 4211,
+     "p50": 5394,
+     "p75": 6364,
+     "p90": 7986,
+     "p95": 9184,
      "drivers": [
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 13.3
+       "effect_pct": 13.5
       },
       {
        "feature": "d14",
        "label": "change over two weeks",
-       "effect_pct": 4.9
+       "effect_pct": 5.0
       },
       {
        "feature": "dtemp7",
        "label": "warming over the last week",
-       "effect_pct": -3.2
+       "effect_pct": -3.0
       }
      ],
-     "explanation": "Biggest influences: today's inflow (+13%), change over two weeks (+5%), warming over the last week (\u22123%)"
+     "explanation": "Biggest influences: today's inflow (+14%), change over two weeks (+5%), warming over the last week (\u22123%)"
     }
    ]
   }
