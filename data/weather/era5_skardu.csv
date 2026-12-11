@@ -6181,3 +6181,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-02,skardu,2.1,-5.7,-1.9,1.0,0.42,era5
 2026-12-03,skardu,6.5,-2.1,2.8,6.8,0.35,era5
 2026-12-04,skardu,4.5,-1.5,1.5,7.1,0.77,era5
+2026-12-05,skardu,4.5,2.2,3.3,10.7,0.0,era5

@@ -6181,3 +6181,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-02,kel,11.3,0.3,4.5,0.0,0.0,era5
 2026-12-03,kel,7.9,0.5,4.3,4.5,0.0,era5
 2026-12-04,kel,4.2,-1.3,2.4,16.0,0.0,era5
+2026-12-05,kel,3.7,0.7,2.4,18.7,0.0,era5
