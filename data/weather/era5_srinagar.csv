@@ -6182,3 +6182,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-03,srinagar,11.0,4.8,8.3,1.8,0.0,era5
 2026-12-04,srinagar,8.8,2.5,6.0,17.7,0.0,era5
 2026-12-05,srinagar,7.5,4.9,6.2,29.6,0.0,era5
+2026-12-06,srinagar,8.6,-0.6,4.1,20.3,0.0,era5
