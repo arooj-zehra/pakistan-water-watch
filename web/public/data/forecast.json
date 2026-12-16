@@ -1,6 +1,6 @@
 {
  "model_version": "v20261124",
- "issued_at": "2026-12-16T00:58:15+00:00",
+ "issued_at": "2026-12-16T15:51:36+00:00",
  "horizons": [
   1,
   3,
@@ -56,9 +56,9 @@
    "overlap_days": 55
   },
   "srinagar": {
-   "tmax_c": 2.47,
-   "tmin_c": 1.97,
-   "tmean_c": 1.62,
+   "tmax_c": 2.87,
+   "tmin_c": 2.36,
+   "tmean_c": 1.96,
    "precip_mm": 2.0,
    "snowfall_cm": 0.5,
    "overlap_days": 55
