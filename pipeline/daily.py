@@ -7,16 +7,22 @@
     python -m pipeline.daily --with-pmd      # also try PMD's monthly sheet
 
 Steps, each logged to ingest_log:
-  1. News: the last few days' IRSA/WAPDA stories from every outlet that has a
-     post list (APP first), through their WordPress APIs. New posts are added
-     to the raw cache and post lists, so the history keeps growing.
-  2. WAPDA press release: if PRESS_RELEASE_URL is set (or --press-file given)
-  3. Weather: last 14 days of ERA5 + today's 16-day forecast for every point
-  4. Freshness check: newest inflow must be at most 3 days old
+  1. Official feed: the Sindh Irrigation Department's public data feed
+     (pipeline.sources.hicsindh), Tarbela and Mangla for every day since the
+     start of the previous month. Fills days the history lacks; where it
+     disagrees with a value already held, the old value stays and the
+     disagreement goes to data/inventory/feed_conflicts.csv.
+  2. News: the last few days' IRSA/WAPDA stories from every outlet that has a
+     post list (APP first), through their WordPress APIs. Since December 2026
+     APP publishes them only now and then, so this is the backup source.
+  3. WAPDA press release: if PRESS_RELEASE_URL is set (or --press-file given)
+  4. Weather: last 14 days of ERA5 + today's 16-day forecast for every point
+  5. Freshness check per dam
   PMD's monthly sheets stopped in 2015, so that step only runs with --with-pmd.
 
-Exit code 1 means a parser broke or data is stale; the workflow then opens a
-GitHub issue so a format change never goes unnoticed.
+Exit code 1 only when a dam's newest figures are more than STALE_AFTER_DAYS
+old: one source being down for a day is logged but raises no alarm, while a
+problem that lasts (a source gone, a format changed) opens a GitHub issue.
 """
 from __future__ import annotations
 
@@ -29,7 +35,8 @@ from . import db
 from .config import PRESS_RELEASE_URL, RAW_PMD_DIR, RAW_PRESS_DIR, WEATHER_POINTS
 from .validate import db_lookups, validate_rows
 
-STALE_AFTER_DAYS = 3
+STALE_AFTER_DAYS = 5   # the official feed is entered by hand and often runs 2-3 days behind
+FEED_CONFLICTS_CSV = "feed_conflicts.csv"
 
 
 def step_pmd(conn, today: date) -> tuple[str, int, str | None]:
@@ -183,7 +190,90 @@ def step_weather(conn, today: date) -> tuple[str, int, str | None]:
     return status, n, "; ".join(errors) or None
 
 
-def run(today: date | None = None, *, skip_weather=False, with_pmd=False, skip_news=False,
+def _existing(conn, station: str, start: date, end: date) -> dict:
+    from sqlalchemy import select
+
+    o = db.observations.c
+    rows = conn.execute(select(o.date, o.level_ft, o.inflow_cusecs, o.outflow_cusecs, o.source).where(
+        o.station_id == station, o.date >= start, o.date <= end)).mappings().all()
+    return {r["date"]: dict(r) for r in rows}
+
+
+def _log_conflicts(conflicts: list[dict]) -> None:
+    import csv
+
+    from .config import INVENTORY_DIR
+
+    if not conflicts:
+        return
+    path = INVENTORY_DIR / FEED_CONFLICTS_CSV
+    fields = ["date", "station_id", "field", "kept", "kept_source", "feed"]
+    seen = set()
+    if path.exists():
+        with path.open(encoding="utf-8") as f:
+            seen = {(r["date"], r["station_id"], r["field"]) for r in csv.DictReader(f)}
+    new = [c for c in conflicts if (c["date"], c["station_id"], c["field"]) not in seen]
+    if not new:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fresh = not path.exists()
+    with path.open("a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        if fresh:
+            w.writeheader()
+        w.writerows(new)
+
+
+def _save_raw(station: str, rows: list[dict], today: date) -> None:
+    """Keep what the feed said, per fetch, so every figure stays traceable."""
+    import json
+
+    from .config import DATA_DIR
+
+    path = DATA_DIR / "raw" / "hicsindh" / f"{today.isoformat()}_{station}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps([{k: (v.isoformat() if hasattr(v, "isoformat") else v)
+                                 for k, v in r.items() if k != "live_storage_maf"} for r in rows],
+                               separators=(",", ":")), encoding="utf-8")
+
+
+def step_hicsindh(conn, today: date, get=None) -> tuple[str, int, str | None]:
+    from .sources import hicsindh as hs
+
+    dead, prev = db_lookups(conn)
+    loaded, notes, worked = 0, [], 0
+    for station in hs.FEEDS:
+        try:
+            rows = hs.parse(hs.fetch(station, get), station)
+        except Exception as e:
+            notes.append(f"{station}: {type(e).__name__}: {e}"[:200])
+            continue
+        if not rows:
+            notes.append(f"{station}: feed returned no readings (format change?)")
+            continue
+        worked += 1
+        _save_raw(station, rows, today)
+        rows, spiky = hs.spikes(rows)
+        good, bad = validate_rows(rows, dead_level_lookup=dead, previous_level=prev)
+        bad = spiky + bad
+        existing = _existing(conn, station, rows[0]["date"], rows[-1]["date"]) if rows else {}
+        new_rows, fills, conflicts = hs.merge(existing, good)
+        db.upsert(conn, db.observations, [{**r, "fetched_at": db.utcnow()} for r in new_rows],
+                  keys=["date", "station_id"])
+        db.upsert(conn, db.observations, [{**r, "fetched_at": db.utcnow()} for r in fills],
+                  keys=["date", "station_id"])
+        db.add_quarantine(conn, bad, source=hs.SOURCE)
+        _log_conflicts(conflicts)
+        loaded += len(new_rows) + len(fills)
+        newest = rows[-1]["date"].isoformat() if rows else "-"
+        notes.append(f"{station}: to {newest}, {len(new_rows)} new day(s), {len(fills)} filled"
+                     + (f", {len(bad)} quarantined" if bad else "")
+                     + (f", {len(conflicts)} disagreement(s) logged" if conflicts else ""))
+    status = "ok" if worked == len(hs.FEEDS) else ("partial" if worked else "failed")
+    return status, loaded, "; ".join(notes) or None
+
+
+def run(today: date | None = None, *, skip_weather=False, with_pmd=False, skip_news=False, skip_feed=False,
         press_url: str | None = PRESS_RELEASE_URL, press_file: str | None = None) -> int:
     today = today or date.today()
     eng = db.get_engine()
@@ -191,6 +281,8 @@ def run(today: date | None = None, *, skip_weather=False, with_pmd=False, skip_n
     broken = []
 
     steps = []
+    if not skip_feed:
+        steps.append(("hicsindh", lambda c: step_hicsindh(c, today)))
     if not skip_news:
         steps.append(("news", lambda c: step_news(c, today)))
     if with_pmd:
@@ -208,9 +300,9 @@ def run(today: date | None = None, *, skip_weather=False, with_pmd=False, skip_n
             except Exception as e:
                 status, n, err = "failed", 0, f"{type(e).__name__}: {e}\n{traceback.format_exc(limit=3)}"
             db.log_run(conn, name, status, n, err)
-        print(f"{name:<12} {status:<8} rows={n:<5} {(err or '')[:200]}")
-        if status == "failed" and name != "weather":
-            broken.append(name)
+        print(f"{name:<12} {status:<8} rows={n:<5} {(err or '')[:300]}")
+        # A source failing for a day is logged, not an alarm: the freshness
+        # check below raises one if the gap lasts.
 
     with eng.begin() as conn:
         for sid in ("tarbela", "mangla"):
@@ -220,6 +312,8 @@ def run(today: date | None = None, *, skip_weather=False, with_pmd=False, skip_n
                 db.log_run(conn, "freshness", "stale", 0, msg)
                 print(f"freshness    stale    {msg}")
                 broken.append(f"stale:{sid}")
+            else:
+                print(f"freshness    ok       {sid}: newest inflow {last} ({(today - last).days} day(s) old)")
     return 1 if broken else 0
 
 
@@ -229,11 +323,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--skip-weather", action="store_true")
     ap.add_argument("--with-pmd", action="store_true", help="also try PMD (archive stopped in 2015)")
     ap.add_argument("--skip-news", action="store_true")
+    ap.add_argument("--skip-feed", action="store_true", help="skip the Sindh Irrigation feed")
     ap.add_argument("--press-file", help="parse a saved release (text or HTML)")
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.date) if args.date else None
     return run(today, skip_weather=args.skip_weather, with_pmd=args.with_pmd,
-               skip_news=args.skip_news, press_file=args.press_file)
+               skip_news=args.skip_news, skip_feed=args.skip_feed, press_file=args.press_file)
 
 
 if __name__ == "__main__":

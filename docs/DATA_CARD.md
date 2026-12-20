@@ -39,7 +39,8 @@ republish. Eighteen candidate sources were probed; these contributed:
 
 | Source | Dam-days | First | Last | How it's collected |
 | --- | --- | --- | --- | --- |
-| Associated Press of Pakistan (APP) | 1,685 | 2017-07-22 | today | WordPress REST API |
+| Sindh Irrigation Department (official feed) | daily since Nov 2026 | 2026-11-01 | today | Public JSON feed behind irrigation.sindh.gov.pk/Flows |
+| Associated Press of Pakistan (APP) | 1,685 | 2017-07-22 | 2026-12-08 | WordPress REST API |
 | UrduPoint | 1,609 | 2016-07-22 | today | XML sitemaps + article pages |
 | Pakistan Observer | 783 | 2019-07-29 | 2026-08 | WordPress REST API |
 | Customs Today | 210 | 2015-01-23 | 2018-07 | WordPress REST API |
@@ -49,6 +50,20 @@ republish. Eighteen candidate sources were probed; these contributed:
 | Energy Update | 3 | 2021-09-07 | 2025-04 | WordPress REST API |
 | Daily Ausaf | 1 | 2025-05-17 | 2025-05-17 | WordPress REST API |
 | Profit (Pakistan Today) | 1 | 2018-08-21 | 2018-08-21 | XML sitemaps |
+
+**Since December 2026** the daily figures come from the Sindh Irrigation
+Department's public data feed (`pipeline/sources/hicsindh.py`): Tarbela from
+IRSA and Mangla from the Punjab Irrigation Department, every day from the
+start of the previous month. APP, the main news source, stopped publishing its
+daily IRSA story after 8 December 2026. On 13 shared days per dam the feed's
+levels matched the news to the hundredth of a foot and Mangla's inflows to
+within 1% (the news rounds to 100); Tarbela's inflows matched on 9 days, and
+the differences were typos on one side or the other. The feed only fills days
+or fields the history lacks; where it disagrees with a value already held, the
+old value stays and the disagreement is logged in
+[`data/inventory/feed_conflicts.csv`](../data/inventory/feed_conflicts.csv).
+An inflow four times off its neighbours is quarantined as a typo before
+validation. Each day's fetch is kept under `data/raw/hicsindh/`.
 
 Counts are per dam-day chosen for the history (the best story for each day);
 the figures on the [Data page](https://pakistan-water-watch.vercel.app/data)
@@ -111,9 +126,11 @@ Kel), plus the forecast API for the days ERA5 hasn't reached yet.
    whenever the data is read, so the original values stay in the database and
    every correction is visible and reversible. How well the checks work is in
    the [anomaly report](ANOMALY_REPORT.md).
-8. **Extend daily.** The GitHub Actions job repeats steps 1 to 7 for the last
-   few days each morning at 10:00 PKT and opens an issue if a parser breaks or
-   the newest figures are more than 3 days old.
+8. **Extend daily.** Each morning at 10:00 PKT the GitHub Actions job reads
+   the official feed (both dams, since the start of the previous month) and
+   the last few days of news stories, then repeats steps 5 to 7. A source that
+   fails for a day is logged; the job opens an issue only once a dam's newest
+   figures are more than 5 days old.
 
 ## Coverage
 

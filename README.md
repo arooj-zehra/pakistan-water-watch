@@ -18,7 +18,7 @@
 | **Forecast skill** | 17–23% lower error than "tomorrow equals today" at every horizon from 1 to 10 days, in four test years the model never saw |
 | **Calibrated uncertainty** | 90% ranges caught 88–93% of real inflows on the 2026 holdout (target 85–95%) |
 | **Prospective evaluation** | Every forecast since 1 Nov 2026 is stored before its day, can't be edited, and is scored automatically when the figures come in |
-| **Rebuilt history** | ~4,500 dam-days from 2015 to today, reconstructed from 9 news outlets after the official archive turned out to hold four months |
+| **Rebuilt history** | ~4,500 dam-days from 2015 to today, reconstructed from 9 news outlets after the official archive turned out to hold four months; extended daily from the Sindh Irrigation Department's official data feed since December 2026 |
 | **Data quality** | Four anomaly checks catch 76% of planted typing errors big enough to matter; a reviewer decides, and decisions apply everywhere |
 | **Running cost** | Zero: GitHub Actions, Neon Postgres (free tier), Vercel, Open-Meteo |
 
@@ -75,7 +75,8 @@ The whole system runs on free services. GitHub Actions runs every step below eac
 
 ```mermaid
 flowchart LR
-    N["News outlets<br/>WordPress APIs, sitemaps"] --> I["Ingest<br/>parse · date · validate"]
+    S["Sindh Irrigation feed<br/>official daily figures"] --> I["Ingest<br/>parse · date · validate"]
+    N["News outlets (backup)<br/>WordPress APIs, sitemaps"] --> I
     P["PMD sheets<br/>(2015)"] --> I
     I --> DB[("Neon Postgres<br/>observations, quarantine")]
     I -. "failures" .-> GH["GitHub issues"]
@@ -104,13 +105,13 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    subgraph ING["Ingest the news"]
+    subgraph ING["Ingest the figures"]
         direction LR
-        a["1 · Fetch the last few<br/>days' stories from<br/>every outlet"] --> b["2 · Parse each dam's<br/>level, inflow, outflow;<br/>date the story"]
+        a["1 · Official feed: both<br/>dams since last month;<br/>news stories as backup"] --> b["2 · Read each dam's<br/>level, inflow, outflow;<br/>guard against typos"]
         b --> c{"3 · Validate"}
         c -- "fails" --> q["Quarantine<br/>(never reaches<br/>the history)"]
-        c -- "passes" --> d["Observations<br/>(best story<br/>per dam-day)"]
-        d --> e["4 · Freshness check<br/>(issue if over<br/>3 days old)"]
+        c -- "passes" --> d["Observations<br/>(fill gaps; never<br/>overwrite)"]
+        d --> e["4 · Freshness check<br/>(issue if over<br/>5 days old)"]
         e --> f["5 · Export website<br/>JSON (reviewed<br/>corrections applied)"]
         f --> g["6 · Anomaly checks<br/>update the<br/>review queue"]
     end
@@ -299,7 +300,8 @@ Stated plainly, because they matter more than the headline numbers.
 **Data**
 
 - **The history has holes.** January–March 2024, February 2025, October–December 2025 (both dams) and February–July 2022 (Tarbela) are largely missing; 2017–2019 are thin. Gaps over 3 days are left empty, never invented.
-- **It comes from news reports, not instruments.** Figures are WAPDA's, retyped by journalists. The anomaly checks catch most large typos but not small ones (a slip from 28,800 to 28,300 is indistinguishable from a real change), and errors repeated for several days look like real changes.
+- **Most of it comes from news reports, not instruments.** Until December 2026 the figures are WAPDA's, retyped by journalists; since then they come from the Sindh Irrigation Department's public feed, which carries the same official figures but is also typed by hand (it had Tarbela's inflow as 246,000 instead of 24,600 on 11 November 2026). The anomaly checks catch most large typos but not small ones (a slip from 28,800 to 28,300 is indistinguishable from a real change), and errors repeated for several days look like real changes.
+- **Sources can disappear.** In December 2026 APP stopped publishing the daily IRSA story that had been the main source, and the site went 12 days without new figures before the official feed replaced it. That feed is undocumented and could change or close too; the news stories stay on as a backup, and the job raises an alarm once a dam goes 5 days without new figures.
 - **One reviewer.** Review decisions are one person's judgement, recorded and reversible, but not independently checked.
 - **Outflows are operator decisions**, so they are recorded but not modelled or forecast.
 
@@ -316,7 +318,7 @@ Stated plainly, because they matter more than the headline numbers.
 
 - **The live record is days old.** The backtest is solid, but the prospective record that really counts needs a full melt season before it means much.
 - **Backtest years are not all equal.** 2021 and 2023 are near-complete; 2024 and 2025 have gaps, so their scores rest on fewer days.
-- **Free-tier infrastructure.** The FastAPI service isn't hosted (the free hosts that remain require a card); the static site covers everything it would. A news outlet changing its format stops ingestion until the parser is updated, though the job opens an issue the same morning.
+- **Free-tier infrastructure.** The FastAPI service isn't hosted (the free hosts that remain require a card); the static site covers everything it would. A source changing its format stops ingestion for that source until the parser is updated; the job opens an issue once a dam's figures are 5 days old.
 - **Not an official source.** This is an independent student project. For operational decisions, use WAPDA and IRSA.
 
 ## Run it yourself
@@ -411,7 +413,7 @@ tests/               110 tests (pytest); CI runs them and builds the site on eve
 
 ## Credits and licences
 
-- **Reservoir figures:** WAPDA and IRSA daily releases, as republished by the Associated Press of Pakistan, UrduPoint, Pakistan Observer, Customs Today, Daily Times, Express Tribune, Energy Update, Daily Ausaf and Profit; Pakistan Meteorological Department, Flood Forecasting Division. Every figure links back to its article in `data/inventory/news_parsed.csv`.
+- **Reservoir figures:** WAPDA and IRSA daily figures; since December 2026 from the [Sindh Irrigation Department](https://irrigation.sindh.gov.pk/Flows/Pakistan)'s public data feed (Tarbela via IRSA, Mangla via the Punjab Irrigation Department); before that as republished by the Associated Press of Pakistan, UrduPoint, Pakistan Observer, Customs Today, Daily Times, Express Tribune, Energy Update, Daily Ausaf and Profit; Pakistan Meteorological Department, Flood Forecasting Division. Every figure links back to its article in `data/inventory/news_parsed.csv`.
 - **Weather:** [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), ERA5 reanalysis from the Copernicus Climate Change Service.
 - **Methods:** conformalized quantile regression (Romano, Patterson and Candès, 2019); LightGBM; STL (Cleveland et al., 1990); Isolation Forest (Liu, Ting and Zhou, 2008).
 - **Code:** [MIT](LICENSE), © 2026 Arooj Zehra.

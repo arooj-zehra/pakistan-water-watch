@@ -1,0 +1,4 @@
+date,station_id,field,kept,kept_source,feed
+2026-11-10,tarbela,inflow_cusecs,23800.0,app,23400.0
+2026-11-13,tarbela,inflow_cusecs,25900.0,app,26900.0
+2026-11-23,tarbela,inflow_cusecs,23400.0,app,23000.0

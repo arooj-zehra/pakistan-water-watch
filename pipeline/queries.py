@@ -29,6 +29,8 @@ SOURCE_NAMES = {
     "dailyausaf": "Daily Ausaf",
     "nation": "The Nation",
     "wapda_press": "WAPDA press release",
+    "hicsindh": "Sindh Irrigation Department (official data feed)",
+    "review": "Reviewer correction",
 }
 CLIMATOLOGY_WINDOW_DAYS = 7   # pool +/- 7 days across years: gaps are common
 CLIMATOLOGY_MIN_VALUES = 5

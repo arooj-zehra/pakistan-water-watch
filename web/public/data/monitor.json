@@ -1,95 +1,95 @@
 {
- "generated_at": "2026-12-19T10:33:18+00:00",
+ "generated_at": "2026-12-20T08:32:59+00:00",
  "status": "ok",
  "alerts": [],
  "watch": [],
  "window_days": 60,
  "recent_scores": {
   "1": {
-   "n": 18,
-   "mae_model": 993,
-   "mae_persistence": 967,
-   "skill_vs_persistence": -0.0277,
-   "coverage50": 0.5,
-   "coverage80": 0.7778,
-   "coverage90": 0.8333
+   "n": 26,
+   "mae_model": 1240,
+   "mae_persistence": 1234,
+   "skill_vs_persistence": -0.0046,
+   "coverage50": 0.4615,
+   "coverage80": 0.7308,
+   "coverage90": 0.8077
   },
   "3": {
-   "n": 8,
-   "mae_model": 1561,
-   "mae_persistence": 1438,
-   "skill_vs_persistence": -0.0861,
-   "coverage50": 0.5,
-   "coverage80": 0.75,
-   "coverage90": 0.875
+   "n": 28,
+   "mae_model": 2614,
+   "mae_persistence": 2522,
+   "skill_vs_persistence": -0.0366,
+   "coverage50": 0.2857,
+   "coverage80": 0.5714,
+   "coverage90": 0.6786
   },
   "5": {
-   "n": 6,
-   "mae_model": 2416,
-   "mae_persistence": 2267,
-   "skill_vs_persistence": -0.0657,
-   "coverage50": 0.3333,
-   "coverage80": 0.6667,
-   "coverage90": 0.8333
+   "n": 28,
+   "mae_model": 2931,
+   "mae_persistence": 2883,
+   "skill_vs_persistence": -0.0168,
+   "coverage50": 0.3929,
+   "coverage80": 0.5714,
+   "coverage90": 0.6786
   },
   "7": {
-   "n": 10,
-   "mae_model": 2996,
-   "mae_persistence": 2120,
-   "skill_vs_persistence": -0.4134,
-   "coverage50": 0.5,
-   "coverage80": 0.6,
-   "coverage90": 0.8
+   "n": 28,
+   "mae_model": 2248,
+   "mae_persistence": 2585,
+   "skill_vs_persistence": 0.1306,
+   "coverage50": 0.5357,
+   "coverage80": 0.5714,
+   "coverage90": 0.8929
   },
   "10": {
-   "n": 6,
-   "mae_model": 2295,
-   "mae_persistence": 2633,
-   "skill_vs_persistence": 0.1284,
-   "coverage50": 0.5,
-   "coverage80": 0.5,
-   "coverage90": 0.5
+   "n": 26,
+   "mae_model": 2499,
+   "mae_persistence": 2918,
+   "skill_vs_persistence": 0.1437,
+   "coverage50": 0.3846,
+   "coverage80": 0.6154,
+   "coverage90": 0.6923
   }
  },
  "drift": {
   "tarbela": {
    "log_q0": {
-    "psi": 0.4,
+    "psi": 0.521,
     "past_years": 8,
-    "past_max": 2.1,
-    "past_p75": 0.48
+    "past_max": 3.946,
+    "past_p75": 1.155
    },
    "pdd7": {
-    "psi": 0.326,
+    "psi": 0.539,
     "past_years": 10,
-    "past_max": 0.794,
-    "past_p75": 0.628
+    "past_max": 1.705,
+    "past_p75": 0.748
    },
    "precip7": {
-    "psi": 0.163,
+    "psi": 0.174,
     "past_years": 10,
-    "past_max": 1.647,
-    "past_p75": 0.427
+    "past_max": 0.727,
+    "past_p75": 0.509
    }
   },
   "mangla": {
    "log_q0": {
-    "psi": 0.877,
+    "psi": 0.568,
     "past_years": 8,
-    "past_max": 6.124,
-    "past_p75": 3.789
+    "past_max": 6.168,
+    "past_p75": 3.994
    },
    "pdd7": {
-    "psi": 0.425,
+    "psi": 0.286,
     "past_years": 10,
-    "past_max": 2.503,
-    "past_p75": 1.477
+    "past_max": 1.845,
+    "past_p75": 1.039
    },
    "precip7": {
-    "psi": 0.099,
+    "psi": 0.133,
     "past_years": 10,
-    "past_max": 2.256,
-    "past_p75": 1.467
+    "past_max": 1.866,
+    "past_p75": 0.837
    }
   }
  },
