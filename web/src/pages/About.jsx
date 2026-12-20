@@ -13,7 +13,8 @@ export default function About() {
       <h1 className="page-title">Where the numbers come from</h1>
       <p className="lede">
         WAPDA and IRSA publish Tarbela and Mangla's figures every morning, but not as a dataset. This site rebuilds the
-        daily record from the news stories that republish them, checks one source against another, and updates every day.
+        daily record, since December 2026 from the Sindh Irrigation Department's official data feed and before that from
+        the news stories that republished the figures, checks one source against another, and updates every day.
       </p>
 
       <h2>Sources</h2>

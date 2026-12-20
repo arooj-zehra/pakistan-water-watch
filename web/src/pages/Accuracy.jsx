@@ -76,6 +76,23 @@ export default function Accuracy() {
         </p>
       ) : (
         <>
+          <div className="stats">
+            <div className="stat">
+              <span className="card-title">Forecasts scored</span>
+              <span className="metric">{acc.scored}<small>of {acc.forecasts_issued}</small></span>
+              <span className="stat-bar" aria-hidden="true"><span style={{ width: `${(acc.scored / acc.forecasts_issued) * 100}%` }} /></span>
+            </div>
+            <div className="stat">
+              <span className="card-title">Average miss</span>
+              <span className="metric">{cusecs(acc.overall.mae_model)}<small>cusecs</small></span>
+              <span className="card-sub">No change misses by {cusecs(acc.overall.mae_persistence)}</span>
+            </div>
+            <div className="stat">
+              <span className="card-title">9 in 10 range caught</span>
+              <span className="metric">{pct(acc.overall.coverage90)}</span>
+              <span className="card-sub">Should be close to 90%</span>
+            </div>
+          </div>
           <p>
             {acc.scored} of {acc.forecasts_issued} forecasts scored since {day(acc.first_issued)}.{' '}
             {acc.overall.n >= MIN_TO_JUDGE ? (
