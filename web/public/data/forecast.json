@@ -1,6 +1,6 @@
 {
  "model_version": "v20261124",
- "issued_at": "2026-12-20T10:40:56+00:00",
+ "issued_at": "2026-12-21T12:45:00+00:00",
  "horizons": [
   1,
   3,
@@ -16,81 +16,81 @@
  "units": "cusecs",
  "weather_adjustments": {
   "gilgit": {
-   "tmax_c": -9.41,
-   "tmin_c": -8.79,
-   "tmean_c": -8.3,
-   "precip_mm": 0.73,
+   "tmax_c": -9.4,
+   "tmin_c": -8.77,
+   "tmean_c": -8.27,
+   "precip_mm": 0.74,
    "snowfall_cm": 0.5,
-   "overlap_days": 52
+   "overlap_days": 51
   },
   "skardu": {
-   "tmax_c": -6.12,
-   "tmin_c": -7.2,
-   "tmean_c": -6.55,
+   "tmax_c": -6.07,
+   "tmin_c": -7.1,
+   "tmean_c": -6.49,
    "precip_mm": 0.67,
-   "snowfall_cm": 0.84,
+   "snowfall_cm": 0.85,
    "overlap_days": 55
   },
   "astore": {
-   "tmax_c": -3.1,
-   "tmin_c": 0.17,
+   "tmax_c": -3.18,
+   "tmin_c": 0.15,
    "tmean_c": -1.22,
    "precip_mm": 0.52,
    "snowfall_cm": 0.5,
    "overlap_days": 55
   },
   "hunza": {
-   "tmax_c": -5.53,
-   "tmin_c": -6.59,
-   "tmean_c": -5.29,
+   "tmax_c": -5.59,
+   "tmin_c": -6.54,
+   "tmean_c": -5.24,
    "precip_mm": 1.1,
    "snowfall_cm": 1.83,
    "overlap_days": 55
   },
   "leh": {
-   "tmax_c": -2.15,
-   "tmin_c": -7.56,
-   "tmean_c": -4.79,
+   "tmax_c": -2.26,
+   "tmin_c": -7.52,
+   "tmean_c": -4.81,
    "precip_mm": 1.6,
    "snowfall_cm": 1.3,
    "overlap_days": 55
   },
   "srinagar": {
-   "tmax_c": 2.84,
-   "tmin_c": 2.36,
-   "tmean_c": 1.95,
+   "tmax_c": 2.86,
+   "tmin_c": 2.31,
+   "tmean_c": 1.91,
    "precip_mm": 2.0,
    "snowfall_cm": 0.5,
    "overlap_days": 55
   },
   "pahalgam": {
-   "tmax_c": 0.0,
-   "tmin_c": -0.23,
-   "tmean_c": -1.01,
-   "precip_mm": 1.0,
+   "tmax_c": -0.03,
+   "tmin_c": -0.18,
+   "tmean_c": -1.02,
+   "precip_mm": 0.99,
    "snowfall_cm": 0.5,
    "overlap_days": 55
   },
   "muzaffarabad": {
-   "tmax_c": 0.24,
-   "tmin_c": 0.78,
-   "tmean_c": 1.05,
+   "tmax_c": 0.21,
+   "tmin_c": 0.82,
+   "tmean_c": 1.04,
    "precip_mm": 0.86,
    "snowfall_cm": 1.0,
    "overlap_days": 55
   },
   "naran": {
-   "tmax_c": -0.48,
-   "tmin_c": 1.95,
-   "tmean_c": 0.83,
-   "precip_mm": 0.67,
+   "tmax_c": -0.61,
+   "tmin_c": 1.97,
+   "tmean_c": 0.81,
+   "precip_mm": 0.66,
    "snowfall_cm": 0.51,
    "overlap_days": 55
   },
   "kel": {
-   "tmax_c": -2.44,
-   "tmin_c": 1.44,
-   "tmean_c": -0.71,
+   "tmax_c": -2.57,
+   "tmin_c": 1.51,
+   "tmean_c": -0.73,
    "precip_mm": 0.73,
    "snowfall_cm": 0.5,
    "overlap_days": 55
@@ -101,22 +101,22 @@
    "issue_date": "2026-12-17",
    "inflow_today": 19900,
    "observed_today": true,
-   "data_age_days": 3,
+   "data_age_days": 4,
    "weather_through": "2026-12-17",
    "warnings": [
-    "The newest inflow figure is 3 days old, so these forecasts start from 2026-12-17."
+    "The newest inflow figure is 4 days old, so these forecasts start from 2026-12-17."
    ],
    "forecasts": [
     {
      "h": 1,
      "target_date": "2026-12-18",
-     "p05": 17624,
+     "p05": 17625,
      "p10": 18368,
-     "p25": 18778,
+     "p25": 18750,
      "p50": 19411,
      "p75": 20466,
-     "p90": 21178,
-     "p95": 22796,
+     "p90": 20966,
+     "p95": 22715,
      "drivers": [
       {
        "feature": "doy",
@@ -129,8 +129,8 @@
     {
      "h": 3,
      "target_date": "2026-12-20",
-     "p05": 15853,
-     "p10": 16594,
+     "p05": 15871,
+     "p10": 16604,
      "p25": 17687,
      "p50": 19363,
      "p75": 21786,
@@ -159,10 +159,10 @@
      "h": 5,
      "target_date": "2026-12-22",
      "p05": 14661,
-     "p10": 16068,
+     "p10": 16049,
      "p25": 17439,
      "p50": 18742,
-     "p75": 22528,
+     "p75": 22493,
      "p90": 24441,
      "p95": 27129,
      "drivers": [
@@ -189,7 +189,7 @@
      "target_date": "2026-12-24",
      "p05": 14035,
      "p10": 15242,
-     "p25": 17272,
+     "p25": 17290,
      "p50": 19542,
      "p75": 22336,
      "p90": 25207,
@@ -222,7 +222,7 @@
      "p50": 20099,
      "p75": 21940,
      "p90": 26934,
-     "p95": 28283,
+     "p95": 28313,
      "drivers": [
       {
        "feature": "level0",
@@ -248,22 +248,22 @@
    "issue_date": "2026-12-17",
    "inflow_today": 7359,
    "observed_today": true,
-   "data_age_days": 3,
+   "data_age_days": 4,
    "weather_through": "2026-12-17",
    "warnings": [
-    "The newest inflow figure is 3 days old, so these forecasts start from 2026-12-17."
+    "The newest inflow figure is 4 days old, so these forecasts start from 2026-12-17."
    ],
    "forecasts": [
     {
      "h": 1,
      "target_date": "2026-12-18",
      "p05": 5735,
-     "p10": 6160,
-     "p25": 6820,
-     "p50": 7207,
-     "p75": 7624,
-     "p90": 8371,
-     "p95": 9217,
+     "p10": 6166,
+     "p25": 6813,
+     "p50": 7209,
+     "p75": 7628,
+     "p90": 8387,
+     "p95": 9231,
      "drivers": [
       {
        "feature": "log_q0",
@@ -273,7 +273,7 @@
       {
        "feature": "d1",
        "label": "change since yesterday",
-       "effect_pct": -1.5
+       "effect_pct": -1.4
       },
       {
        "feature": "observed0",
@@ -281,16 +281,16 @@
        "effect_pct": 0.9
       }
      ],
-     "explanation": "Biggest influences: today's inflow (+2%), change since yesterday (\u22122%), whether today's figure was reported (+1%)"
+     "explanation": "Biggest influences: today's inflow (+2%), change since yesterday (\u22121%), whether today's figure was reported (+1%)"
     },
     {
      "h": 3,
      "target_date": "2026-12-20",
-     "p05": 5239,
-     "p10": 5583,
+     "p05": 5243,
+     "p10": 5584,
      "p25": 6183,
      "p50": 7198,
-     "p75": 8045,
+     "p75": 8058,
      "p90": 9797,
      "p95": 11004,
      "drivers": [
@@ -315,18 +315,18 @@
     {
      "h": 5,
      "target_date": "2026-12-22",
-     "p05": 5158,
-     "p10": 5616,
-     "p25": 6344,
-     "p50": 7493,
-     "p75": 9130,
-     "p90": 11620,
-     "p95": 12854,
+     "p05": 5155,
+     "p10": 5617,
+     "p25": 6328,
+     "p50": 7513,
+     "p75": 9194,
+     "p90": 11661,
+     "p95": 13008,
      "drivers": [
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 5.8
+       "effect_pct": 5.9
       },
       {
        "feature": "doy",
@@ -334,22 +334,22 @@
        "effect_pct": -2.1
       },
       {
-       "feature": "rm30",
-       "label": "the 30-day average",
-       "effect_pct": -1.6
+       "feature": "precip14",
+       "label": "rain and snow over two weeks",
+       "effect_pct": 1.7
       }
      ],
-     "explanation": "Biggest influences: today's inflow (+6%), the time of year (\u22122%), the 30-day average (\u22122%)"
+     "explanation": "Biggest influences: today's inflow (+6%), the time of year (\u22122%), rain and snow over two weeks (+2%)"
     },
     {
      "h": 7,
      "target_date": "2026-12-24",
-     "p05": 5015,
-     "p10": 5632,
-     "p25": 6755,
-     "p50": 8235,
-     "p75": 9184,
-     "p90": 10890,
+     "p05": 5001,
+     "p10": 5645,
+     "p25": 6759,
+     "p50": 8197,
+     "p75": 9263,
+     "p90": 10831,
      "p95": 12451,
      "drivers": [
       {
@@ -360,31 +360,31 @@
       {
        "feature": "doy",
        "label": "the time of year",
-       "effect_pct": -2.6
+       "effect_pct": -2.5
       },
       {
-       "feature": "pdd14",
-       "label": "warmth over two weeks (melt)",
+       "feature": "d3",
+       "label": "change over 3 days",
        "effect_pct": 2.4
       }
      ],
-     "explanation": "Biggest influences: today's inflow (+9%), the time of year (\u22123%), warmth over two weeks (melt) (+2%)"
+     "explanation": "Biggest influences: today's inflow (+9%), the time of year (\u22122%), change over 3 days (+2%)"
     },
     {
      "h": 10,
      "target_date": "2026-12-27",
-     "p05": 4791,
-     "p10": 5248,
+     "p05": 4793,
+     "p10": 5270,
      "p25": 6522,
-     "p50": 7483,
+     "p50": 7475,
      "p75": 9238,
-     "p90": 11062,
-     "p95": 12556,
+     "p90": 10978,
+     "p95": 12552,
      "drivers": [
       {
        "feature": "log_q0",
        "label": "today's inflow",
-       "effect_pct": 8.9
+       "effect_pct": 9.0
       },
       {
        "feature": "doy",

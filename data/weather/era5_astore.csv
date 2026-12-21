@@ -6191,3 +6191,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-12,astore,0.6,-6.2,-2.5,1.5,0.91,era5
 2026-12-13,astore,-3.0,-10.2,-7.0,0.0,0.0,era5
 2026-12-14,astore,-6.7,-12.4,-9.5,0.0,0.0,era5
+2026-12-15,astore,-7.3,-14.6,-10.3,0.0,0.0,era5
