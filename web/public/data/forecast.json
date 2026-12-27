@@ -1,6 +1,6 @@
 {
  "model_version": "v20261124",
- "issued_at": "2026-12-26T11:33:14+00:00",
+ "issued_at": "2026-12-27T11:40:12+00:00",
  "horizons": [
   1,
   3,
@@ -16,83 +16,83 @@
  "units": "cusecs",
  "weather_adjustments": {
   "gilgit": {
-   "tmax_c": -9.36,
-   "tmin_c": -7.76,
-   "tmean_c": -7.69,
-   "precip_mm": 0.74,
-   "snowfall_cm": 0.5,
-   "overlap_days": 51
+   "tmax_c": -9.34,
+   "tmin_c": -7.68,
+   "tmean_c": -7.89,
+   "precip_mm": 0.78,
+   "snowfall_cm": 0.83,
+   "overlap_days": 56
   },
   "skardu": {
-   "tmax_c": -5.67,
-   "tmin_c": -6.58,
-   "tmean_c": -6.04,
-   "precip_mm": 0.75,
-   "snowfall_cm": 1.09,
+   "tmax_c": -5.55,
+   "tmin_c": -6.98,
+   "tmean_c": -6.37,
+   "precip_mm": 0.6,
+   "snowfall_cm": 1.52,
    "overlap_days": 55
   },
   "astore": {
-   "tmax_c": -3.41,
-   "tmin_c": 0.33,
-   "tmean_c": -1.19,
-   "precip_mm": 0.53,
-   "snowfall_cm": 0.5,
+   "tmax_c": -3.47,
+   "tmin_c": -0.06,
+   "tmean_c": -1.58,
+   "precip_mm": 0.56,
+   "snowfall_cm": 0.56,
    "overlap_days": 55
   },
   "hunza": {
-   "tmax_c": -5.66,
-   "tmin_c": -6.29,
-   "tmean_c": -5.08,
-   "precip_mm": 1.21,
+   "tmax_c": -5.71,
+   "tmin_c": -6.6,
+   "tmean_c": -5.46,
+   "precip_mm": 1.23,
    "snowfall_cm": 2.0,
    "overlap_days": 55
   },
   "leh": {
-   "tmax_c": -2.57,
-   "tmin_c": -6.88,
-   "tmean_c": -4.66,
-   "precip_mm": 1.79,
+   "tmax_c": -2.66,
+   "tmin_c": -7.12,
+   "tmean_c": -4.98,
+   "precip_mm": 1.78,
    "snowfall_cm": 1.51,
    "overlap_days": 55
   },
   "srinagar": {
-   "tmax_c": 2.88,
-   "tmin_c": 2.33,
-   "tmean_c": 1.97,
+   "tmax_c": 2.81,
+   "tmin_c": 2.09,
+   "tmean_c": 1.77,
    "precip_mm": 2.0,
-   "snowfall_cm": 0.5,
+   "snowfall_cm": 0.98,
    "overlap_days": 55
   },
   "pahalgam": {
    "tmax_c": -0.11,
-   "tmin_c": -0.02,
-   "tmean_c": -1.01,
-   "precip_mm": 1.08,
-   "snowfall_cm": 0.5,
+   "tmin_c": -0.37,
+   "tmean_c": -1.35,
+   "precip_mm": 1.14,
+   "snowfall_cm": 1.27,
    "overlap_days": 55
   },
   "muzaffarabad": {
-   "tmax_c": 0.07,
-   "tmin_c": 0.94,
-   "tmean_c": 0.97,
+   "tmax_c": 0.02,
+   "tmin_c": 0.71,
+   "tmean_c": 0.76,
    "precip_mm": 0.86,
    "snowfall_cm": 1.0,
    "overlap_days": 55
   },
   "naran": {
-   "tmax_c": -0.92,
-   "tmin_c": 2.03,
-   "tmean_c": 0.62,
-   "precip_mm": 0.62,
-   "snowfall_cm": 0.65,
+   "tmax_c": -0.97,
+   "tmin_c": 1.75,
+   "tmean_c": 0.27,
+   "precip_mm": 0.61,
+   "snowfall_cm": 0.79,
    "overlap_days": 55
   },
   "kel": {
-   "tmax_c": -2.87,
-   "tmin_c": 1.53,
-   "tmean_c": -0.88,
-   "precip_mm": 0.74,
-   "snowfall_cm": 0.55,
+   "tmax_c": -2.91,
+   "tmin_c": 1.03,
+   "tmean_c": -1.29,
+   "precip_mm": 0.77,
+   "snowfall_cm": 1.41,
    "overlap_days": 55
   }
  },
@@ -101,10 +101,10 @@
    "issue_date": "2026-12-17",
    "inflow_today": 19900,
    "observed_today": true,
-   "data_age_days": 9,
+   "data_age_days": 10,
    "weather_through": "2026-12-17",
    "warnings": [
-    "The newest inflow figure is 9 days old, so these forecasts start from 2026-12-17."
+    "The newest inflow figure is 10 days old, so these forecasts start from 2026-12-17."
    ],
    "forecasts": [
     {
@@ -248,10 +248,10 @@
    "issue_date": "2026-12-17",
    "inflow_today": 7359,
    "observed_today": true,
-   "data_age_days": 9,
+   "data_age_days": 10,
    "weather_through": "2026-12-17",
    "warnings": [
-    "The newest inflow figure is 9 days old, so these forecasts start from 2026-12-17."
+    "The newest inflow figure is 10 days old, so these forecasts start from 2026-12-17."
    ],
    "forecasts": [
     {
