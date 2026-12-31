@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-12-30T12:39:54+00:00",
+ "generated_at": "2026-12-31T12:58:08+00:00",
  "status": "ok",
  "alerts": [],
  "watch": [],
  "window_days": 60,
  "recent_scores": {
   "1": {
-   "n": 26,
-   "mae_model": 1240,
-   "mae_persistence": 1234,
-   "skill_vs_persistence": -0.0046,
-   "coverage50": 0.4615,
-   "coverage80": 0.7308,
-   "coverage90": 0.8077
+   "n": 27,
+   "mae_model": 1201,
+   "mae_persistence": 1214,
+   "skill_vs_persistence": 0.0112,
+   "coverage50": 0.4815,
+   "coverage80": 0.7407,
+   "coverage90": 0.8148
   },
   "3": {
-   "n": 28,
-   "mae_model": 2614,
-   "mae_persistence": 2522,
-   "skill_vs_persistence": -0.0366,
-   "coverage50": 0.2857,
-   "coverage80": 0.5714,
-   "coverage90": 0.6786
+   "n": 29,
+   "mae_model": 2542,
+   "mae_persistence": 2473,
+   "skill_vs_persistence": -0.028,
+   "coverage50": 0.3103,
+   "coverage80": 0.5862,
+   "coverage90": 0.6897
   },
   "5": {
-   "n": 28,
-   "mae_model": 2931,
-   "mae_persistence": 2883,
-   "skill_vs_persistence": -0.0168,
-   "coverage50": 0.3929,
-   "coverage80": 0.5714,
-   "coverage90": 0.6786
+   "n": 29,
+   "mae_model": 2888,
+   "mae_persistence": 2807,
+   "skill_vs_persistence": -0.0286,
+   "coverage50": 0.4138,
+   "coverage80": 0.5862,
+   "coverage90": 0.6897
   },
   "7": {
-   "n": 28,
-   "mae_model": 2248,
-   "mae_persistence": 2585,
-   "skill_vs_persistence": 0.1306,
-   "coverage50": 0.5357,
-   "coverage80": 0.5714,
-   "coverage90": 0.8929
+   "n": 29,
+   "mae_model": 2259,
+   "mae_persistence": 2575,
+   "skill_vs_persistence": 0.1229,
+   "coverage50": 0.5517,
+   "coverage80": 0.5862,
+   "coverage90": 0.8966
   },
   "10": {
-   "n": 26,
-   "mae_model": 2499,
-   "mae_persistence": 2918,
-   "skill_vs_persistence": 0.1437,
-   "coverage50": 0.3846,
-   "coverage80": 0.6154,
-   "coverage90": 0.6923
+   "n": 28,
+   "mae_model": 2468,
+   "mae_persistence": 2913,
+   "skill_vs_persistence": 0.1527,
+   "coverage50": 0.3929,
+   "coverage80": 0.6429,
+   "coverage90": 0.7143
   }
  },
  "drift": {
   "tarbela": {
    "log_q0": {
-    "psi": 0.521,
+    "psi": 0.671,
     "past_years": 8,
-    "past_max": 3.946,
-    "past_p75": 1.155
+    "past_max": 5.784,
+    "past_p75": 1.856
    },
    "pdd7": {
-    "psi": 0.539,
+    "psi": 0.602,
     "past_years": 10,
-    "past_max": 1.705,
-    "past_p75": 0.748
+    "past_max": 1.737,
+    "past_p75": 0.813
    },
    "precip7": {
-    "psi": 0.174,
+    "psi": 0.402,
     "past_years": 10,
-    "past_max": 0.727,
-    "past_p75": 0.509
+    "past_max": 1.753,
+    "past_p75": 0.403
    }
   },
   "mangla": {

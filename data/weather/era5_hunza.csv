@@ -6201,3 +6201,4 @@ date,point_id,tmax_c,tmin_c,tmean_c,precip_mm,snowfall_cm,model
 2026-12-22,hunza,-2.6,-10.9,-6.6,0.0,0.0,era5
 2026-12-23,hunza,-4.6,-10.7,-7.9,0.9,0.63,era5
 2026-12-24,hunza,-5.4,-15.7,-9.5,0.0,0.0,era5
+2026-12-25,hunza,-3.9,-15.6,-7.5,4.5,3.15,era5
