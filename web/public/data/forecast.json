@@ -1,6 +1,6 @@
 {
  "model_version": "v20261124",
- "issued_at": "2026-12-31T12:58:02+00:00",
+ "issued_at": "2027-01-01T13:30:57+00:00",
  "horizons": [
   1,
   3,
@@ -16,83 +16,83 @@
  "units": "cusecs",
  "weather_adjustments": {
   "gilgit": {
-   "tmax_c": -9.43,
-   "tmin_c": -7.34,
-   "tmean_c": -7.73,
-   "precip_mm": 0.77,
+   "tmax_c": -9.44,
+   "tmin_c": -7.35,
+   "tmean_c": -7.75,
+   "precip_mm": 0.76,
    "snowfall_cm": 0.82,
-   "overlap_days": 53
+   "overlap_days": 52
   },
   "skardu": {
-   "tmax_c": -5.0,
-   "tmin_c": -5.81,
-   "tmean_c": -5.53,
-   "precip_mm": 0.65,
-   "snowfall_cm": 1.77,
+   "tmax_c": -4.9,
+   "tmin_c": -5.63,
+   "tmean_c": -5.38,
+   "precip_mm": 0.61,
+   "snowfall_cm": 1.98,
    "overlap_days": 55
   },
   "astore": {
-   "tmax_c": -3.51,
-   "tmin_c": 0.6,
-   "tmean_c": -1.19,
-   "precip_mm": 0.58,
-   "snowfall_cm": 0.63,
+   "tmax_c": -3.53,
+   "tmin_c": 0.7,
+   "tmean_c": -1.16,
+   "precip_mm": 0.64,
+   "snowfall_cm": 0.93,
    "overlap_days": 55
   },
   "hunza": {
-   "tmax_c": -5.82,
-   "tmin_c": -6.01,
-   "tmean_c": -5.05,
-   "precip_mm": 1.17,
-   "snowfall_cm": 2.0,
+   "tmax_c": -5.87,
+   "tmin_c": -5.88,
+   "tmean_c": -5.02,
+   "precip_mm": 0.96,
+   "snowfall_cm": 1.91,
    "overlap_days": 55
   },
   "leh": {
-   "tmax_c": -3.07,
-   "tmin_c": -6.39,
-   "tmean_c": -4.76,
-   "precip_mm": 1.34,
-   "snowfall_cm": 1.15,
+   "tmax_c": -3.08,
+   "tmin_c": -6.21,
+   "tmean_c": -4.65,
+   "precip_mm": 1.35,
+   "snowfall_cm": 1.17,
    "overlap_days": 55
   },
   "srinagar": {
-   "tmax_c": 2.8,
-   "tmin_c": 2.36,
-   "tmean_c": 1.92,
-   "precip_mm": 2.0,
-   "snowfall_cm": 0.52,
+   "tmax_c": 2.81,
+   "tmin_c": 2.4,
+   "tmean_c": 1.96,
+   "precip_mm": 1.84,
+   "snowfall_cm": 0.5,
    "overlap_days": 55
   },
   "pahalgam": {
    "tmax_c": -0.19,
-   "tmin_c": 0.06,
+   "tmin_c": 0.05,
    "tmean_c": -1.16,
-   "precip_mm": 0.9,
-   "snowfall_cm": 0.82,
+   "precip_mm": 1.0,
+   "snowfall_cm": 0.84,
    "overlap_days": 55
   },
   "muzaffarabad": {
-   "tmax_c": -0.12,
-   "tmin_c": 0.83,
-   "tmean_c": 0.77,
-   "precip_mm": 0.82,
+   "tmax_c": -0.17,
+   "tmin_c": 0.85,
+   "tmean_c": 0.74,
+   "precip_mm": 0.92,
    "snowfall_cm": 1.0,
    "overlap_days": 55
   },
   "naran": {
    "tmax_c": -1.23,
-   "tmin_c": 2.28,
-   "tmean_c": 0.35,
-   "precip_mm": 0.62,
-   "snowfall_cm": 0.79,
+   "tmin_c": 2.37,
+   "tmean_c": 0.37,
+   "precip_mm": 0.65,
+   "snowfall_cm": 0.87,
    "overlap_days": 55
   },
   "kel": {
-   "tmax_c": -3.19,
-   "tmin_c": 1.19,
-   "tmean_c": -1.33,
-   "precip_mm": 0.76,
-   "snowfall_cm": 1.62,
+   "tmax_c": -3.24,
+   "tmin_c": 1.13,
+   "tmean_c": -1.38,
+   "precip_mm": 0.75,
+   "snowfall_cm": 2.0,
    "overlap_days": 55
   }
  },
@@ -101,20 +101,20 @@
    "issue_date": "2026-12-31",
    "inflow_today": 18300,
    "observed_today": true,
-   "data_age_days": 0,
-   "weather_through": "2026-12-30",
+   "data_age_days": 1,
+   "weather_through": "2026-12-31",
    "warnings": [],
    "forecasts": [
     {
      "h": 1,
      "target_date": "2027-01-01",
-     "p05": 16306,
-     "p10": 16794,
-     "p25": 17530,
-     "p50": 18208,
+     "p05": 16332,
+     "p10": 16756,
+     "p25": 17544,
+     "p50": 18228,
      "p75": 19943,
-     "p90": 20631,
-     "p95": 21658,
+     "p90": 20664,
+     "p95": 21665,
      "drivers": [
       {
        "feature": "d3",
@@ -122,33 +122,33 @@
        "effect_pct": 0.7
       },
       {
-       "feature": "precip3",
-       "label": "rain and snow over 3 days",
-       "effect_pct": -0.6
-      },
-      {
        "feature": "snow7",
        "label": "snowfall over a week",
        "effect_pct": -0.6
+      },
+      {
+       "feature": "d1",
+       "label": "change since yesterday",
+       "effect_pct": -0.6
       }
      ],
-     "explanation": "Biggest influences: change over 3 days (+1%), rain and snow over 3 days (\u22121%), snowfall over a week (\u22121%)"
+     "explanation": "Biggest influences: change over 3 days (+1%), snowfall over a week (\u22121%), change since yesterday (\u22121%)"
     },
     {
      "h": 3,
      "target_date": "2027-01-03",
-     "p05": 14295,
-     "p10": 15408,
-     "p25": 16988,
-     "p50": 18689,
+     "p05": 14347,
+     "p10": 15506,
+     "p25": 17068,
+     "p50": 18725,
      "p75": 20702,
-     "p90": 22431,
-     "p95": 22859,
+     "p90": 22430,
+     "p95": 22931,
      "drivers": [
       {
        "feature": "snow30",
        "label": "snowfall over 30 days",
-       "effect_pct": 2.9
+       "effect_pct": 3.0
       },
       {
        "feature": "snow7",
@@ -166,13 +166,13 @@
     {
      "h": 5,
      "target_date": "2027-01-05",
-     "p05": 13085,
-     "p10": 14862,
-     "p25": 16723,
-     "p50": 18930,
-     "p75": 22410,
-     "p90": 26021,
-     "p95": 28570,
+     "p05": 13093,
+     "p10": 14850,
+     "p25": 16656,
+     "p50": 18883,
+     "p75": 22536,
+     "p90": 26541,
+     "p95": 28607,
      "drivers": [
       {
        "feature": "snow7",
@@ -187,31 +187,31 @@
       {
        "feature": "level0",
        "label": "the lake level",
-       "effect_pct": 2.5
+       "effect_pct": 2.7
       }
      ],
-     "explanation": "Biggest influences: snowfall over a week (\u22123%), snowfall over 30 days (+3%), the lake level (+2%)"
+     "explanation": "Biggest influences: snowfall over a week (\u22123%), snowfall over 30 days (+3%), the lake level (+3%)"
     },
     {
      "h": 7,
      "target_date": "2027-01-07",
-     "p05": 12639,
-     "p10": 14145,
-     "p25": 17464,
-     "p50": 20082,
-     "p75": 24619,
-     "p90": 28960,
-     "p95": 34438,
+     "p05": 12637,
+     "p10": 14301,
+     "p25": 17435,
+     "p50": 19816,
+     "p75": 24292,
+     "p90": 29004,
+     "p95": 34334,
      "drivers": [
-      {
-       "feature": "precip14",
-       "label": "rain and snow over two weeks",
-       "effect_pct": 2.7
-      },
       {
        "feature": "d3",
        "label": "change over 3 days",
        "effect_pct": 2.4
+      },
+      {
+       "feature": "level0",
+       "label": "the lake level",
+       "effect_pct": 2.2
       },
       {
        "feature": "rm30",
@@ -219,28 +219,28 @@
        "effect_pct": 2.1
       }
      ],
-     "explanation": "Biggest influences: rain and snow over two weeks (+3%), change over 3 days (+2%), the 30-day average (+2%)"
+     "explanation": "Biggest influences: change over 3 days (+2%), the lake level (+2%), the 30-day average (+2%)"
     },
     {
      "h": 10,
      "target_date": "2027-01-10",
-     "p05": 12873,
-     "p10": 14672,
-     "p25": 17701,
-     "p50": 20160,
-     "p75": 23118,
-     "p90": 28432,
-     "p95": 28432,
+     "p05": 12859,
+     "p10": 14658,
+     "p25": 17706,
+     "p50": 20093,
+     "p75": 22800,
+     "p90": 28510,
+     "p95": 28510,
      "drivers": [
       {
        "feature": "level0",
        "label": "the lake level",
-       "effect_pct": 6.1
+       "effect_pct": 6.2
       },
       {
        "feature": "doy",
        "label": "the time of year",
-       "effect_pct": -3.1
+       "effect_pct": -3.0
       },
       {
        "feature": "pdd14",
@@ -256,10 +256,10 @@
    "issue_date": "2026-12-17",
    "inflow_today": 7359,
    "observed_today": true,
-   "data_age_days": 14,
+   "data_age_days": 15,
    "weather_through": "2026-12-17",
    "warnings": [
-    "The newest inflow figure is 14 days old, so these forecasts start from 2026-12-17."
+    "The newest inflow figure is 15 days old, so these forecasts start from 2026-12-17."
    ],
    "forecasts": [
     {
