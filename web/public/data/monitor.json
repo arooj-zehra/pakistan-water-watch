@@ -1,18 +1,18 @@
 {
- "generated_at": "2027-01-01T13:31:05+00:00",
+ "generated_at": "2027-01-02T12:01:04+00:00",
  "status": "ok",
  "alerts": [],
  "watch": [],
  "window_days": 60,
  "recent_scores": {
   "1": {
-   "n": 27,
-   "mae_model": 1201,
-   "mae_persistence": 1214,
-   "skill_vs_persistence": 0.0112,
-   "coverage50": 0.4815,
-   "coverage80": 0.7407,
-   "coverage90": 0.8148
+   "n": 25,
+   "mae_model": 1078,
+   "mae_persistence": 1091,
+   "skill_vs_persistence": 0.0122,
+   "coverage50": 0.52,
+   "coverage80": 0.8,
+   "coverage90": 0.88
   },
   "3": {
    "n": 27,
@@ -60,7 +60,7 @@
     "past_p75": 1.856
    },
    "pdd7": {
-    "psi": 0.602,
+    "psi": 0.252,
     "past_years": 10,
     "past_max": 1.737,
     "past_p75": 0.813

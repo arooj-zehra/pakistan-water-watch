@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:28:29+00:00",
+ "generated_at": "2027-01-02T12:00:05+00:00",
  "pending": [
   {
    "kind": "anomaly",
@@ -10321,6 +10321,23 @@
    "raw_text": null
   },
   {
+   "kind": "quarantine",
+   "ref": "q27",
+   "flagged_at": "2027-01-02",
+   "source": "hicsindh",
+   "reason": "inflow 246,000 is 9.6x the days around it (25,500): likely a typo in the feed",
+   "parsed": {
+    "date": "2026-11-11",
+    "inflow_cusecs": 246000.0,
+    "level_ft": 1489.87,
+    "live_storage_maf": null,
+    "outflow_cusecs": 77600.0,
+    "source": "hicsindh",
+    "station_id": "tarbela"
+   },
+   "raw_text": null
+  },
+  {
    "kind": "conflict",
    "ref": "c2026-08-10-tarbela-72",
    "station_id": "tarbela",
@@ -14341,7 +14358,7 @@
  ],
  "counts": {
   "anomaly": 120,
-  "quarantine": 26,
+  "quarantine": 27,
   "conflict": 49
  },
  "decided": 7,
